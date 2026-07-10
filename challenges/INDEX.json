@@ -1,0 +1,1610 @@
+{
+  "easy": [
+    {
+      "slug": "01-fizzbuzz",
+      "title": "FizzBuzz",
+      "acceptance": [
+        {
+          "summary": "Correct FizzBuzz at 15",
+          "detail": "Check that: Correct FizzBuzz at 15"
+        },
+        {
+          "summary": "Plain numbers as strings",
+          "detail": "Check that: Plain numbers as strings"
+        },
+        {
+          "summary": "Length equals n",
+          "detail": "Check that: Length equals n"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Node.js docs",
+          "url": "https://nodejs.org/docs/latest/api/"
+        },
+        {
+          "title": "MDN JavaScript",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+        }
+      ]
+    },
+    {
+      "slug": "02-string-parsing",
+      "title": "Log Line Parser",
+      "acceptance": [
+        {
+          "summary": "Valid line parses",
+          "detail": "Check that: Valid line parses"
+        },
+        {
+          "summary": "Whitespace trimmed",
+          "detail": "Check that: Whitespace trimmed"
+        },
+        {
+          "summary": "Bad line throws",
+          "detail": "Check that: Bad line throws"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Node.js docs",
+          "url": "https://nodejs.org/docs/latest/api/"
+        },
+        {
+          "title": "MDN JavaScript",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+        }
+      ]
+    },
+    {
+      "slug": "03-file-line-counter",
+      "title": "File Line Counter",
+      "acceptance": [
+        {
+          "summary": "Counts non-empty lines",
+          "detail": "Check that: Counts non-empty lines"
+        },
+        {
+          "summary": "Empty file returns 0",
+          "detail": "Check that: Empty file returns 0"
+        },
+        {
+          "summary": "Missing file rejects",
+          "detail": "Check that: Missing file rejects"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Node.js docs",
+          "url": "https://nodejs.org/docs/latest/api/"
+        },
+        {
+          "title": "MDN JavaScript",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+        }
+      ]
+    },
+    {
+      "slug": "04-json-config",
+      "title": "JSON Config Loader",
+      "acceptance": [
+        {
+          "summary": "Valid config loads",
+          "detail": "Check that: Valid config loads"
+        },
+        {
+          "summary": "Bad JSON throws",
+          "detail": "Check that: Bad JSON throws"
+        },
+        {
+          "summary": "Missing port throws",
+          "detail": "Check that: Missing port throws"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Node.js docs",
+          "url": "https://nodejs.org/docs/latest/api/"
+        },
+        {
+          "title": "MDN JavaScript",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+        }
+      ]
+    },
+    {
+      "slug": "05-cli-args",
+      "title": "CLI Args with parseArgs",
+      "acceptance": [
+        {
+          "summary": "Parses --name",
+          "detail": "Check that: Parses --name"
+        },
+        {
+          "summary": "Reads command positional",
+          "detail": "Check that: Reads command positional"
+        },
+        {
+          "summary": "Missing name throws",
+          "detail": "Check that: Missing name throws"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Node.js docs",
+          "url": "https://nodejs.org/docs/latest/api/"
+        },
+        {
+          "title": "MDN JavaScript",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+        }
+      ]
+    },
+    {
+      "slug": "06-fetch-client",
+      "title": "Fetch JSON Client",
+      "acceptance": [
+        {
+          "summary": "Returns parsed JSON",
+          "detail": "Check that: Returns parsed JSON"
+        },
+        {
+          "summary": "Throws on 404",
+          "detail": "Check that: Throws on 404"
+        },
+        {
+          "summary": "Sets Accept header optional",
+          "detail": "Check that: Sets Accept header optional"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Node.js docs",
+          "url": "https://nodejs.org/docs/latest/api/"
+        },
+        {
+          "title": "MDN JavaScript",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+        }
+      ]
+    },
+    {
+      "slug": "07-http-hello",
+      "title": "HTTP Hello Server",
+      "acceptance": [
+        {
+          "summary": "GET / returns hello JSON",
+          "detail": "Check that: GET / returns hello JSON"
+        },
+        {
+          "summary": "Other paths 404",
+          "detail": "Check that: Other paths 404"
+        },
+        {
+          "summary": "JSON content-type",
+          "detail": "Check that: JSON content-type"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Node.js docs",
+          "url": "https://nodejs.org/docs/latest/api/"
+        },
+        {
+          "title": "MDN JavaScript",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+        }
+      ]
+    },
+    {
+      "slug": "08-env-config",
+      "title": "Environment Config",
+      "acceptance": [
+        {
+          "summary": "Defaults work",
+          "detail": "Check that: Defaults work"
+        },
+        {
+          "summary": "Custom PORT used",
+          "detail": "Check that: Custom PORT used"
+        },
+        {
+          "summary": "Bad PORT throws",
+          "detail": "Check that: Bad PORT throws"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Node.js docs",
+          "url": "https://nodejs.org/docs/latest/api/"
+        },
+        {
+          "title": "MDN JavaScript",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+        }
+      ]
+    },
+    {
+      "slug": "09-vitest-sum",
+      "title": "Sum with Vitest",
+      "acceptance": [
+        {
+          "summary": "sum([]) === 0",
+          "detail": "Check that: sum([]) === 0"
+        },
+        {
+          "summary": "sum([1,2,3]) === 6",
+          "detail": "Check that: sum([1,2,3]) === 6"
+        }
+      ],
+      "resources": [
+        {
+          "title": "vitest – docs",
+          "url": "https://vitest.dev/guide/"
+        }
+      ]
+    },
+    {
+      "slug": "10-buffer-encoding",
+      "title": "Buffer Encoding",
+      "acceptance": [
+        {
+          "summary": "Round-trip works",
+          "detail": "Check that: Round-trip works"
+        },
+        {
+          "summary": "Hex encodes",
+          "detail": "Check that: Hex encodes"
+        },
+        {
+          "summary": "Bad input handled",
+          "detail": "Check that: Bad input handled"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Node.js docs",
+          "url": "https://nodejs.org/docs/latest/api/"
+        },
+        {
+          "title": "MDN JavaScript",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+        }
+      ]
+    },
+    {
+      "slug": "11-stream-lines",
+      "title": "Stream Lines",
+      "acceptance": [
+        {
+          "summary": "Collects lines",
+          "detail": "Check that: Collects lines"
+        },
+        {
+          "summary": "Skips blanks",
+          "detail": "Check that: Skips blanks"
+        },
+        {
+          "summary": "Completes on end",
+          "detail": "Check that: Completes on end"
+        }
+      ],
+      "resources": [
+        {
+          "title": "streams – docs",
+          "url": "https://nodejs.org/api/stream.html"
+        }
+      ]
+    },
+    {
+      "slug": "12-retry-helper",
+      "title": "Async Retry Helper",
+      "acceptance": [
+        {
+          "summary": "Succeeds without retry",
+          "detail": "Check that: Succeeds without retry"
+        },
+        {
+          "summary": "Retries then succeeds",
+          "detail": "Check that: Retries then succeeds"
+        },
+        {
+          "summary": "Exhausts and throws",
+          "detail": "Check that: Exhausts and throws"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Node.js docs",
+          "url": "https://nodejs.org/docs/latest/api/"
+        },
+        {
+          "title": "MDN JavaScript",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+        }
+      ]
+    },
+    {
+      "slug": "13-map-set-unique",
+      "title": "Unique by Key",
+      "acceptance": [
+        {
+          "summary": "Dedupes by key",
+          "detail": "Check that: Dedupes by key"
+        },
+        {
+          "summary": "Last wins",
+          "detail": "Check that: Last wins"
+        },
+        {
+          "summary": "Empty ok",
+          "detail": "Check that: Empty ok"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Node.js docs",
+          "url": "https://nodejs.org/docs/latest/api/"
+        },
+        {
+          "title": "MDN JavaScript",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+        }
+      ]
+    },
+    {
+      "slug": "14-url-search-params",
+      "title": "URL Search Params",
+      "acceptance": [
+        {
+          "summary": "Builds query string",
+          "detail": "Check that: Builds query string"
+        },
+        {
+          "summary": "Reads param",
+          "detail": "Check that: Reads param"
+        },
+        {
+          "summary": "Missing → null",
+          "detail": "Check that: Missing → null"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Node.js docs",
+          "url": "https://nodejs.org/docs/latest/api/"
+        },
+        {
+          "title": "MDN JavaScript",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+        }
+      ]
+    },
+    {
+      "slug": "15-simple-logger",
+      "title": "Simple Logger",
+      "acceptance": [
+        {
+          "summary": "Filters debug when min=info",
+          "detail": "Check that: Filters debug when min=info"
+        },
+        {
+          "summary": "Includes timestamp",
+          "detail": "Check that: Includes timestamp"
+        },
+        {
+          "summary": "JSON shape",
+          "detail": "Check that: JSON shape"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Node.js docs",
+          "url": "https://nodejs.org/docs/latest/api/"
+        },
+        {
+          "title": "MDN JavaScript",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+        }
+      ]
+    },
+    {
+      "slug": "16-zod-parse",
+      "title": "Schema Parse (Zod-style)",
+      "acceptance": [
+        {
+          "summary": "Valid user passes",
+          "detail": "Check that: Valid user passes"
+        },
+        {
+          "summary": "Missing id throws",
+          "detail": "Check that: Missing id throws"
+        },
+        {
+          "summary": "Negative age throws",
+          "detail": "Check that: Negative age throws"
+        }
+      ],
+      "resources": [
+        {
+          "title": "typescript – docs",
+          "url": "https://www.typescriptlang.org/docs/"
+        }
+      ]
+    },
+    {
+      "slug": "17-esm-module",
+      "title": "ESM Utilities",
+      "acceptance": [
+        {
+          "summary": "add works",
+          "detail": "Check that: add works"
+        },
+        {
+          "summary": "mul works",
+          "detail": "Check that: mul works"
+        },
+        {
+          "summary": "compute(2,3) === 8",
+          "detail": "Check that: compute(2,3) === 8"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Node.js docs",
+          "url": "https://nodejs.org/docs/latest/api/"
+        },
+        {
+          "title": "MDN JavaScript",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+        }
+      ]
+    },
+    {
+      "slug": "18-path-safe",
+      "title": "Safe Path Join",
+      "acceptance": [
+        {
+          "summary": "Joins normal paths",
+          "detail": "Check that: Joins normal paths"
+        },
+        {
+          "summary": "Rejects ../escape",
+          "detail": "Check that: Rejects ../escape"
+        },
+        {
+          "summary": "Absolute result",
+          "detail": "Check that: Absolute result"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Node.js docs",
+          "url": "https://nodejs.org/docs/latest/api/"
+        },
+        {
+          "title": "MDN JavaScript",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+        }
+      ]
+    },
+    {
+      "slug": "19-typescript-util",
+      "title": "Typed Pick Utility",
+      "acceptance": [
+        {
+          "summary": "Picks keys",
+          "detail": "Check that: Picks keys"
+        },
+        {
+          "summary": "Types compile",
+          "detail": "Check that: Types compile"
+        },
+        {
+          "summary": "Empty keys → {}",
+          "detail": "Check that: Empty keys → {}"
+        }
+      ],
+      "resources": [
+        {
+          "title": "typescript – docs",
+          "url": "https://www.typescriptlang.org/docs/"
+        }
+      ]
+    },
+    {
+      "slug": "20-git-checklist",
+      "title": "PR Checklist Validator",
+      "acceptance": [
+        {
+          "summary": "Valid PR ok",
+          "detail": "Check that: Valid PR ok"
+        },
+        {
+          "summary": "Bad branch errors",
+          "detail": "Check that: Bad branch errors"
+        },
+        {
+          "summary": "Multiple errors collected",
+          "detail": "Check that: Multiple errors collected"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Node.js docs",
+          "url": "https://nodejs.org/docs/latest/api/"
+        },
+        {
+          "title": "MDN JavaScript",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+        }
+      ]
+    }
+  ],
+  "medium": [
+    {
+      "slug": "01-express-crud",
+      "title": "Express CRUD Router",
+      "acceptance": [
+        {
+          "summary": "Core Express CRUD router works",
+          "detail": "Check that: Core Express CRUD router works"
+        },
+        {
+          "summary": "Failure path is explicit",
+          "detail": "Check that: Failure path is explicit"
+        },
+        {
+          "summary": "Exports are usable from tests",
+          "detail": "Check that: Exports are usable from tests"
+        }
+      ],
+      "resources": [
+        {
+          "title": "express – docs",
+          "url": "https://expressjs.com/"
+        }
+      ]
+    },
+    {
+      "slug": "02-fastify-plugin",
+      "title": "Fastify Plugin",
+      "acceptance": [
+        {
+          "summary": "Core Fastify plugin with encapsulation works",
+          "detail": "Check that: Core Fastify plugin with encapsulation works"
+        },
+        {
+          "summary": "Failure path is explicit",
+          "detail": "Check that: Failure path is explicit"
+        },
+        {
+          "summary": "Exports are usable from tests",
+          "detail": "Check that: Exports are usable from tests"
+        }
+      ],
+      "resources": [
+        {
+          "title": "fastify – docs",
+          "url": "https://fastify.dev/docs/latest/"
+        }
+      ]
+    },
+    {
+      "slug": "03-nestjs-module",
+      "title": "NestJS Module Sketch",
+      "acceptance": [
+        {
+          "summary": "Core NestJS provider + controller sketch works",
+          "detail": "Check that: Core NestJS provider + controller sketch works"
+        },
+        {
+          "summary": "Failure path is explicit",
+          "detail": "Check that: Failure path is explicit"
+        },
+        {
+          "summary": "Exports are usable from tests",
+          "detail": "Check that: Exports are usable from tests"
+        }
+      ],
+      "resources": [
+        {
+          "title": "nestjs – docs",
+          "url": "https://docs.nestjs.com/"
+        }
+      ]
+    },
+    {
+      "slug": "04-prisma-queries",
+      "title": "Prisma Query Helpers",
+      "acceptance": [
+        {
+          "summary": "Core Prisma-style repository helpers works",
+          "detail": "Check that: Core Prisma-style repository helpers works"
+        },
+        {
+          "summary": "Failure path is explicit",
+          "detail": "Check that: Failure path is explicit"
+        },
+        {
+          "summary": "Exports are usable from tests",
+          "detail": "Check that: Exports are usable from tests"
+        }
+      ],
+      "resources": [
+        {
+          "title": "prisma – docs",
+          "url": "https://www.prisma.io/docs"
+        }
+      ]
+    },
+    {
+      "slug": "05-mongoose-model",
+      "title": "Mongoose Model Shape",
+      "acceptance": [
+        {
+          "summary": "Core Mongoose-like schema validation works",
+          "detail": "Check that: Core Mongoose-like schema validation works"
+        },
+        {
+          "summary": "Failure path is explicit",
+          "detail": "Check that: Failure path is explicit"
+        },
+        {
+          "summary": "Exports are usable from tests",
+          "detail": "Check that: Exports are usable from tests"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Node.js docs",
+          "url": "https://nodejs.org/docs/latest/api/"
+        },
+        {
+          "title": "MDN JavaScript",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+        }
+      ]
+    },
+    {
+      "slug": "06-redis-cache",
+      "title": "Redis Cache Wrapper",
+      "acceptance": [
+        {
+          "summary": "Core cache-aside getOrSet works",
+          "detail": "Check that: Core cache-aside getOrSet works"
+        },
+        {
+          "summary": "Failure path is explicit",
+          "detail": "Check that: Failure path is explicit"
+        },
+        {
+          "summary": "Exports are usable from tests",
+          "detail": "Check that: Exports are usable from tests"
+        }
+      ],
+      "resources": [
+        {
+          "title": "redis – docs",
+          "url": "https://redis.io/docs/"
+        }
+      ]
+    },
+    {
+      "slug": "07-jwt-middleware",
+      "title": "JWT Auth Middleware",
+      "acceptance": [
+        {
+          "summary": "Core Express JWT middleware works",
+          "detail": "Check that: Core Express JWT middleware works"
+        },
+        {
+          "summary": "Failure path is explicit",
+          "detail": "Check that: Failure path is explicit"
+        },
+        {
+          "summary": "Exports are usable from tests",
+          "detail": "Check that: Exports are usable from tests"
+        }
+      ],
+      "resources": [
+        {
+          "title": "jwt – docs",
+          "url": "https://jwt.io/introduction"
+        }
+      ]
+    },
+    {
+      "slug": "08-refresh-tokens",
+      "title": "Refresh Token Rotation",
+      "acceptance": [
+        {
+          "summary": "Core refresh token store rotation works",
+          "detail": "Check that: Core refresh token store rotation works"
+        },
+        {
+          "summary": "Failure path is explicit",
+          "detail": "Check that: Failure path is explicit"
+        },
+        {
+          "summary": "Exports are usable from tests",
+          "detail": "Check that: Exports are usable from tests"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Node.js docs",
+          "url": "https://nodejs.org/docs/latest/api/"
+        },
+        {
+          "title": "MDN JavaScript",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+        }
+      ]
+    },
+    {
+      "slug": "09-openapi-spec",
+      "title": "OpenAPI Route Meta",
+      "acceptance": [
+        {
+          "summary": "Spec includes defined routes",
+          "detail": "Check that: Spec includes defined routes"
+        },
+        {
+          "summary": "operationId present",
+          "detail": "Check that: operationId present"
+        },
+        {
+          "summary": "Unknown routes ignored",
+          "detail": "Check that: Unknown routes ignored"
+        }
+      ],
+      "resources": [
+        {
+          "title": "express – docs",
+          "url": "https://expressjs.com/"
+        }
+      ]
+    },
+    {
+      "slug": "10-graphql-resolver",
+      "title": "GraphQL Resolver",
+      "acceptance": [
+        {
+          "summary": "Posts match user",
+          "detail": "Check that: Posts match user"
+        },
+        {
+          "summary": "Async resolver works",
+          "detail": "Check that: Async resolver works"
+        },
+        {
+          "summary": "Factory is reusable",
+          "detail": "Check that: Factory is reusable"
+        }
+      ],
+      "resources": [
+        {
+          "title": "graphql – docs",
+          "url": "https://graphql.org/learn/"
+        }
+      ]
+    },
+    {
+      "slug": "11-websocket-chat",
+      "title": "WebSocket Room Hub",
+      "acceptance": [
+        {
+          "summary": "Join then broadcast reaches socket",
+          "detail": "Check that: Join then broadcast reaches socket"
+        },
+        {
+          "summary": "Leave stops delivery",
+          "detail": "Check that: Leave stops delivery"
+        },
+        {
+          "summary": "Multiple rooms isolated",
+          "detail": "Check that: Multiple rooms isolated"
+        }
+      ],
+      "resources": [
+        {
+          "title": "websocket – docs",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API"
+        }
+      ]
+    },
+    {
+      "slug": "12-bullmq-worker",
+      "title": "BullMQ Job Processor",
+      "acceptance": [
+        {
+          "summary": "Valid job sends mail",
+          "detail": "Check that: Valid job sends mail"
+        },
+        {
+          "summary": "Invalid job throws",
+          "detail": "Check that: Invalid job throws"
+        },
+        {
+          "summary": "Processor is reusable",
+          "detail": "Check that: Processor is reusable"
+        }
+      ],
+      "resources": [
+        {
+          "title": "bullmq – docs",
+          "url": "https://docs.bullmq.io/"
+        }
+      ]
+    },
+    {
+      "slug": "13-sqs-consumer",
+      "title": "SQS Message Handler",
+      "acceptance": [
+        {
+          "summary": "Valid payload deletes",
+          "detail": "Check that: Valid payload deletes"
+        },
+        {
+          "summary": "Bad JSON deletes",
+          "detail": "Check that: Bad JSON deletes"
+        },
+        {
+          "summary": "Process failure retries",
+          "detail": "Check that: Process failure retries"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Node.js docs",
+          "url": "https://nodejs.org/docs/latest/api/"
+        },
+        {
+          "title": "MDN JavaScript",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+        }
+      ]
+    },
+    {
+      "slug": "14-kafka-consumer",
+      "title": "Kafka Consumer Offset",
+      "acceptance": [
+        {
+          "summary": "Tracks max offset",
+          "detail": "Check that: Tracks max offset"
+        },
+        {
+          "summary": "Partitions isolated",
+          "detail": "Check that: Partitions isolated"
+        },
+        {
+          "summary": "latest is snapshot",
+          "detail": "Check that: latest is snapshot"
+        }
+      ],
+      "resources": [
+        {
+          "title": "kafka – docs",
+          "url": "https://kafka.apache.org/documentation/"
+        }
+      ]
+    },
+    {
+      "slug": "15-multipart-upload",
+      "title": "Multipart Upload Guard",
+      "acceptance": [
+        {
+          "summary": "Valid png passes",
+          "detail": "Check that: Valid png passes"
+        },
+        {
+          "summary": "Oversize throws",
+          "detail": "Check that: Oversize throws"
+        },
+        {
+          "summary": "Bad MIME throws",
+          "detail": "Check that: Bad MIME throws"
+        }
+      ],
+      "resources": [
+        {
+          "title": "express – docs",
+          "url": "https://expressjs.com/"
+        }
+      ]
+    },
+    {
+      "slug": "16-rate-limiter",
+      "title": "Token Bucket Limiter",
+      "acceptance": [
+        {
+          "summary": "Burst up to capacity",
+          "detail": "Check that: Burst up to capacity"
+        },
+        {
+          "summary": "Refill over time",
+          "detail": "Check that: Refill over time"
+        },
+        {
+          "summary": "Returns false when empty",
+          "detail": "Check that: Returns false when empty"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Node.js docs",
+          "url": "https://nodejs.org/docs/latest/api/"
+        },
+        {
+          "title": "MDN JavaScript",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+        }
+      ]
+    },
+    {
+      "slug": "17-repository-pattern",
+      "title": "User Repository Port",
+      "acceptance": [
+        {
+          "summary": "Save then find works",
+          "detail": "Check that: Save then find works"
+        },
+        {
+          "summary": "Missing email null",
+          "detail": "Check that: Missing email null"
+        },
+        {
+          "summary": "Case-insensitive lookup",
+          "detail": "Check that: Case-insensitive lookup"
+        }
+      ],
+      "resources": [
+        {
+          "title": "typescript – docs",
+          "url": "https://www.typescriptlang.org/docs/"
+        }
+      ]
+    },
+    {
+      "slug": "18-factory-strategy",
+      "title": "Notifier Factory",
+      "acceptance": [
+        {
+          "summary": "Email strategy called",
+          "detail": "Check that: Email strategy called"
+        },
+        {
+          "summary": "SMS strategy called",
+          "detail": "Check that: SMS strategy called"
+        },
+        {
+          "summary": "Unknown throws",
+          "detail": "Check that: Unknown throws"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Node.js docs",
+          "url": "https://nodejs.org/docs/latest/api/"
+        },
+        {
+          "title": "MDN JavaScript",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+        }
+      ]
+    },
+    {
+      "slug": "19-pino-request-id",
+      "title": "Pino Request ID Middleware",
+      "acceptance": [
+        {
+          "summary": "Sets requestId",
+          "detail": "Check that: Sets requestId"
+        },
+        {
+          "summary": "Child logger attached",
+          "detail": "Check that: Child logger attached"
+        },
+        {
+          "summary": "next called",
+          "detail": "Check that: next called"
+        }
+      ],
+      "resources": [
+        {
+          "title": "express – docs",
+          "url": "https://expressjs.com/"
+        }
+      ]
+    },
+    {
+      "slug": "20-zod-config",
+      "title": "Zod Env Config",
+      "acceptance": [
+        {
+          "summary": "Defaults apply",
+          "detail": "Check that: Defaults apply"
+        },
+        {
+          "summary": "Missing DB URL fails",
+          "detail": "Check that: Missing DB URL fails"
+        },
+        {
+          "summary": "PORT is number",
+          "detail": "Check that: PORT is number"
+        }
+      ],
+      "resources": [
+        {
+          "title": "zod – docs",
+          "url": "https://zod.dev/"
+        }
+      ]
+    },
+    {
+      "slug": "21-dockerized-api",
+      "title": "Docker Compose API Stack",
+      "acceptance": [
+        {
+          "summary": "api and redis defined",
+          "detail": "Check that: api and redis defined"
+        },
+        {
+          "summary": "Port 3000 published",
+          "detail": "Check that: Port 3000 published"
+        },
+        {
+          "summary": "REDIS_URL present",
+          "detail": "Check that: REDIS_URL present"
+        }
+      ],
+      "resources": [
+        {
+          "title": "docker – docs",
+          "url": "https://docs.docker.com/get-started/"
+        }
+      ]
+    },
+    {
+      "slug": "22-tsup-library",
+      "title": "tsup Library Build",
+      "acceptance": [
+        {
+          "summary": "import path set",
+          "detail": "Check that: import path set"
+        },
+        {
+          "summary": "require path set",
+          "detail": "Check that: require path set"
+        },
+        {
+          "summary": "types defined",
+          "detail": "Check that: types defined"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Node.js docs",
+          "url": "https://nodejs.org/docs/latest/api/"
+        },
+        {
+          "title": "MDN JavaScript",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+        }
+      ]
+    },
+    {
+      "slug": "23-vitest-playwright",
+      "title": "API Test with Supertest",
+      "acceptance": [
+        {
+          "summary": "Returns status and body",
+          "detail": "Check that: Returns status and body"
+        },
+        {
+          "summary": "Works with Express app",
+          "detail": "Check that: Works with Express app"
+        },
+        {
+          "summary": "No open port needed",
+          "detail": "Check that: No open port needed"
+        }
+      ],
+      "resources": [
+        {
+          "title": "vitest – docs",
+          "url": "https://vitest.dev/guide/"
+        }
+      ]
+    },
+    {
+      "slug": "24-worker-threads",
+      "title": "Worker Thread Pool Sketch",
+      "acceptance": [
+        {
+          "summary": "Returns task result",
+          "detail": "Check that: Returns task result"
+        },
+        {
+          "summary": "Respects pool object",
+          "detail": "Check that: Respects pool object"
+        },
+        {
+          "summary": "Async API",
+          "detail": "Check that: Async API"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Node.js docs",
+          "url": "https://nodejs.org/docs/latest/api/"
+        },
+        {
+          "title": "MDN JavaScript",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+        }
+      ]
+    },
+    {
+      "slug": "25-child-process",
+      "title": "Child Process Runner",
+      "acceptance": [
+        {
+          "summary": "Resolves stdout",
+          "detail": "Check that: Resolves stdout"
+        },
+        {
+          "summary": "Non-zero rejects",
+          "detail": "Check that: Non-zero rejects"
+        },
+        {
+          "summary": "No shell injection (array args)",
+          "detail": "Check that: No shell injection (array args)"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Node.js docs",
+          "url": "https://nodejs.org/docs/latest/api/"
+        },
+        {
+          "title": "MDN JavaScript",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+        }
+      ]
+    },
+    {
+      "slug": "26-domain-events",
+      "title": "Domain Event Bus",
+      "acceptance": [
+        {
+          "summary": "Handler invoked",
+          "detail": "Check that: Handler invoked"
+        },
+        {
+          "summary": "Multiple handlers run",
+          "detail": "Check that: Multiple handlers run"
+        },
+        {
+          "summary": "Unknown event no-op",
+          "detail": "Check that: Unknown event no-op"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Node.js docs",
+          "url": "https://nodejs.org/docs/latest/api/"
+        },
+        {
+          "title": "MDN JavaScript",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+        }
+      ]
+    },
+    {
+      "slug": "27-clean-architecture",
+      "title": "Clean Architecture Use Case",
+      "acceptance": [
+        {
+          "summary": "New user saved",
+          "detail": "Check that: New user saved"
+        },
+        {
+          "summary": "Duplicate rejected",
+          "detail": "Check that: Duplicate rejected"
+        },
+        {
+          "summary": "No framework imports",
+          "detail": "Check that: No framework imports"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Node.js docs",
+          "url": "https://nodejs.org/docs/latest/api/"
+        },
+        {
+          "title": "MDN JavaScript",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+        }
+      ]
+    },
+    {
+      "slug": "28-grpc-stub",
+      "title": "gRPC Unary Handler",
+      "acceptance": [
+        {
+          "summary": "Found user returned",
+          "detail": "Check that: Found user returned"
+        },
+        {
+          "summary": "Missing error",
+          "detail": "Check that: Missing error"
+        },
+        {
+          "summary": "Async lookup awaited",
+          "detail": "Check that: Async lookup awaited"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Node.js docs",
+          "url": "https://nodejs.org/docs/latest/api/"
+        },
+        {
+          "title": "MDN JavaScript",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+        }
+      ]
+    }
+  ],
+  "hard": [
+    {
+      "slug": "nestjs-rbac",
+      "title": "NestJS RBAC Guard",
+      "acceptance": [
+        {
+          "summary": "Allowed role passes",
+          "detail": "Check that: Allowed role passes"
+        },
+        {
+          "summary": "Missing role fails",
+          "detail": "Check that: Missing role fails"
+        },
+        {
+          "summary": "No user fails",
+          "detail": "Check that: No user fails"
+        }
+      ],
+      "resources": [
+        {
+          "title": "nestjs – docs",
+          "url": "https://docs.nestjs.com/"
+        }
+      ]
+    },
+    {
+      "slug": "prisma-transactions",
+      "title": "Prisma Interactive Transaction",
+      "acceptance": [
+        {
+          "summary": "Successful transfer",
+          "detail": "Check that: Successful transfer"
+        },
+        {
+          "summary": "Rollback on low balance",
+          "detail": "Check that: Rollback on low balance"
+        },
+        {
+          "summary": "Atomic updates",
+          "detail": "Check that: Atomic updates"
+        }
+      ],
+      "resources": [
+        {
+          "title": "prisma – docs",
+          "url": "https://www.prisma.io/docs"
+        }
+      ]
+    },
+    {
+      "slug": "event-driven-orders",
+      "title": "Event-Driven Order Pipeline",
+      "acceptance": [
+        {
+          "summary": "All handlers run",
+          "detail": "Check that: All handlers run"
+        },
+        {
+          "summary": "Failure reported",
+          "detail": "Check that: Failure reported"
+        },
+        {
+          "summary": "Register multiple handlers",
+          "detail": "Check that: Register multiple handlers"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Node.js docs",
+          "url": "https://nodejs.org/docs/latest/api/"
+        },
+        {
+          "title": "MDN JavaScript",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+        }
+      ]
+    },
+    {
+      "slug": "production-dockerfile",
+      "title": "Production Dockerfile",
+      "acceptance": [
+        {
+          "summary": "Build stage present",
+          "detail": "Check that: Build stage present"
+        },
+        {
+          "summary": "USER node",
+          "detail": "Check that: USER node"
+        },
+        {
+          "summary": "HEALTHCHECK or EXPOSE",
+          "detail": "Check that: HEALTHCHECK or EXPOSE"
+        }
+      ],
+      "resources": [
+        {
+          "title": "docker – docs",
+          "url": "https://docs.docker.com/get-started/"
+        }
+      ]
+    },
+    {
+      "slug": "rag-ingest",
+      "title": "RAG Ingest Pipeline",
+      "acceptance": [
+        {
+          "summary": "Counts chunks",
+          "detail": "Check that: Counts chunks"
+        },
+        {
+          "summary": "Overlap implemented",
+          "detail": "Check that: Overlap implemented"
+        },
+        {
+          "summary": "store.upsert per chunk",
+          "detail": "Check that: store.upsert per chunk"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Node.js docs",
+          "url": "https://nodejs.org/docs/latest/api/"
+        },
+        {
+          "title": "MDN JavaScript",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+        }
+      ]
+    },
+    {
+      "slug": "structured-llm",
+      "title": "Structured LLM Output",
+      "acceptance": [
+        {
+          "summary": "Valid parses",
+          "detail": "Check that: Valid parses"
+        },
+        {
+          "summary": "Default currency",
+          "detail": "Check that: Default currency"
+        },
+        {
+          "summary": "Bad total fails",
+          "detail": "Check that: Bad total fails"
+        }
+      ],
+      "resources": [
+        {
+          "title": "zod – docs",
+          "url": "https://zod.dev/"
+        }
+      ]
+    },
+    {
+      "slug": "opentelemetry",
+      "title": "OpenTelemetry Span Wrapper",
+      "acceptance": [
+        {
+          "summary": "Returns value",
+          "detail": "Check that: Returns value"
+        },
+        {
+          "summary": "Ends span",
+          "detail": "Check that: Ends span"
+        },
+        {
+          "summary": "Records error",
+          "detail": "Check that: Records error"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Node.js docs",
+          "url": "https://nodejs.org/docs/latest/api/"
+        },
+        {
+          "title": "MDN JavaScript",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+        }
+      ]
+    },
+    {
+      "slug": "k8s-health",
+      "title": "K8s Health Probes",
+      "acceptance": [
+        {
+          "summary": "livez 200",
+          "detail": "Check that: livez 200"
+        },
+        {
+          "summary": "readyz 503 when db down",
+          "detail": "Check that: readyz 503 when db down"
+        },
+        {
+          "summary": "readyz 200 when healthy",
+          "detail": "Check that: readyz 200 when healthy"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Node.js docs",
+          "url": "https://nodejs.org/docs/latest/api/"
+        },
+        {
+          "title": "MDN JavaScript",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+        }
+      ]
+    }
+  ],
+  "very-hard": [
+    {
+      "slug": "mcp-server",
+      "title": "MCP Tool Server",
+      "acceptance": [
+        {
+          "summary": "Lists echo",
+          "detail": "Check that: Lists echo"
+        },
+        {
+          "summary": "Echo works",
+          "detail": "Check that: Echo works"
+        },
+        {
+          "summary": "Unknown errors",
+          "detail": "Check that: Unknown errors"
+        }
+      ],
+      "resources": [
+        {
+          "title": "mcp – docs",
+          "url": "https://modelcontextprotocol.io/"
+        }
+      ]
+    },
+    {
+      "slug": "production-rag",
+      "title": "Production RAG Query",
+      "acceptance": [
+        {
+          "summary": "Returns answer string",
+          "detail": "Check that: Returns answer string"
+        },
+        {
+          "summary": "Citations array",
+          "detail": "Check that: Citations array"
+        },
+        {
+          "summary": "Retrieve called",
+          "detail": "Check that: Retrieve called"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Node.js docs",
+          "url": "https://nodejs.org/docs/latest/api/"
+        },
+        {
+          "title": "MDN JavaScript",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+        }
+      ]
+    },
+    {
+      "slug": "multi-agent",
+      "title": "Multi-Agent Orchestrator",
+      "acceptance": [
+        {
+          "summary": "Routes correctly",
+          "detail": "Check that: Routes correctly"
+        },
+        {
+          "summary": "Unknown task errors",
+          "detail": "Check that: Unknown task errors"
+        },
+        {
+          "summary": "Returns agent name",
+          "detail": "Check that: Returns agent name"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Node.js docs",
+          "url": "https://nodejs.org/docs/latest/api/"
+        },
+        {
+          "title": "MDN JavaScript",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+        }
+      ]
+    },
+    {
+      "slug": "distributed-scheduler",
+      "title": "Distributed Scheduler",
+      "acceptance": [
+        {
+          "summary": "Due tasks returned",
+          "detail": "Check that: Due tasks returned"
+        },
+        {
+          "summary": "Future skipped",
+          "detail": "Check that: Future skipped"
+        },
+        {
+          "summary": "Duplicate id ignored",
+          "detail": "Check that: Duplicate id ignored"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Node.js docs",
+          "url": "https://nodejs.org/docs/latest/api/"
+        },
+        {
+          "title": "MDN JavaScript",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+        }
+      ]
+    },
+    {
+      "slug": "event-sourcing-cqrs",
+      "title": "Event Sourcing + CQRS",
+      "acceptance": [
+        {
+          "summary": "Replay balance correct",
+          "detail": "Check that: Replay balance correct"
+        },
+        {
+          "summary": "Overdraft blocked",
+          "detail": "Check that: Overdraft blocked"
+        },
+        {
+          "summary": "Append only",
+          "detail": "Check that: Append only"
+        }
+      ],
+      "resources": [
+        {
+          "title": "Node.js docs",
+          "url": "https://nodejs.org/docs/latest/api/"
+        },
+        {
+          "title": "MDN JavaScript",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+        }
+      ]
+    }
+  ]
+}
