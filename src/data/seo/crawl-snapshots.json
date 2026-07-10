@@ -1,0 +1,304 @@
+{
+  "snapshots": [
+    {
+      "path": "/get-started",
+      "title": "Get Started · NodeTeacher",
+      "description": "Setup, study paths, and how to get the most from NodeTeacher.",
+      "body": "Setup, study paths, and how to get the most from NodeTeacher."
+    },
+    {
+      "path": "/challenges",
+      "title": "Node Challenges · NodeTeacher",
+      "description": "Hands-on Node.js coding challenges from easy to very hard with acceptance criteria.",
+      "body": "Hands-on Node.js coding challenges from easy to very hard with acceptance criteria."
+    },
+    {
+      "path": "/flashcards",
+      "title": "Flashcards · NodeTeacher",
+      "description": "Quick-review flashcards for Express, NestJS, TypeScript, RAG, MCP, and more.",
+      "body": "Quick-review flashcards for Express, NestJS, TypeScript, RAG, MCP, and more."
+    },
+    {
+      "path": "/node-basics",
+      "title": "Node Basics · NodeTeacher",
+      "description": "Node.js from zero: modules, async, TypeScript, npm, files, HTTP, and testing.",
+      "body": "Node.js from zero: modules, async, TypeScript, npm, files, HTTP, and testing."
+    },
+    {
+      "path": "/node-patterns",
+      "title": "Node Patterns · NodeTeacher",
+      "description": "Node.js idioms and design patterns with examples for interviews and production code.",
+      "body": "Node.js idioms and design patterns with examples for interviews and production code."
+    },
+    {
+      "path": "/system-design",
+      "title": "System Design · NodeTeacher",
+      "description": "Backend system design problems and interview walkthroughs with Node.js.",
+      "body": "Backend system design problems and interview walkthroughs with Node.js."
+    },
+    {
+      "path": "/flashcards/advanced-js",
+      "title": "Advanced JavaScript · Flashcards",
+      "description": "Study 15 flashcards on Advanced JavaScript for Node.js interviews.",
+      "body": "Study 15 flashcards on Advanced JavaScript for Node.js interviews."
+    },
+    {
+      "path": "/flashcards/ai-llm-rag-mcp",
+      "title": "AI, RAG, Agents & MCP · Flashcards",
+      "description": "Study 15 flashcards on AI, RAG, Agents & MCP for Node.js interviews.",
+      "body": "Study 15 flashcards on AI, RAG, Agents & MCP for Node.js interviews."
+    },
+    {
+      "path": "/flashcards/async-event-loop",
+      "title": "Async Programming & Event Loop · Flashcards",
+      "description": "Study 15 flashcards on Async Programming & Event Loop for Node.js interviews.",
+      "body": "Study 15 flashcards on Async Programming & Event Loop for Node.js interviews."
+    },
+    {
+      "path": "/flashcards/auth-security",
+      "title": "Auth & Security · Flashcards",
+      "description": "Study 15 flashcards on Auth & Security for Node.js interviews.",
+      "body": "Study 15 flashcards on Auth & Security for Node.js interviews."
+    },
+    {
+      "path": "/flashcards/cloud-aws",
+      "title": "Cloud & AWS · Flashcards",
+      "description": "Study 15 flashcards on Cloud & AWS for Node.js interviews.",
+      "body": "Study 15 flashcards on Cloud & AWS for Node.js interviews."
+    },
+    {
+      "path": "/flashcards/databases-sql",
+      "title": "Databases & SQL · Flashcards",
+      "description": "Study 15 flashcards on Databases & SQL for Node.js interviews.",
+      "body": "Study 15 flashcards on Databases & SQL for Node.js interviews."
+    },
+    {
+      "path": "/flashcards/devops-docker",
+      "title": "Docker, K8s & CI/CD · Flashcards",
+      "description": "Study 15 flashcards on Docker, K8s & CI/CD for Node.js interviews.",
+      "body": "Study 15 flashcards on Docker, K8s & CI/CD for Node.js interviews."
+    },
+    {
+      "path": "/flashcards/express",
+      "title": "Express.js · Flashcards",
+      "description": "Study 15 flashcards on Express.js for Node.js interviews.",
+      "body": "Study 15 flashcards on Express.js for Node.js interviews."
+    },
+    {
+      "path": "/flashcards/fastify",
+      "title": "Fastify · Flashcards",
+      "description": "Study 15 flashcards on Fastify for Node.js interviews.",
+      "body": "Study 15 flashcards on Fastify for Node.js interviews."
+    },
+    {
+      "path": "/flashcards/intermediate-js",
+      "title": "Intermediate JavaScript · Flashcards",
+      "description": "Study 15 flashcards on Intermediate JavaScript for Node.js interviews.",
+      "body": "Study 15 flashcards on Intermediate JavaScript for Node.js interviews."
+    },
+    {
+      "path": "/flashcards/js-fundamentals",
+      "title": "JavaScript Fundamentals · Flashcards",
+      "description": "Study 15 flashcards on JavaScript Fundamentals for Node.js interviews.",
+      "body": "Study 15 flashcards on JavaScript Fundamentals for Node.js interviews."
+    },
+    {
+      "path": "/flashcards/nestjs",
+      "title": "NestJS · Flashcards",
+      "description": "Study 15 flashcards on NestJS for Node.js interviews.",
+      "body": "Study 15 flashcards on NestJS for Node.js interviews."
+    },
+    {
+      "path": "/flashcards/node-runtime",
+      "title": "Node.js Runtime Internals · Flashcards",
+      "description": "Study 15 flashcards on Node.js Runtime Internals for Node.js interviews.",
+      "body": "Study 15 flashcards on Node.js Runtime Internals for Node.js interviews."
+    },
+    {
+      "path": "/flashcards/mongodb-redis",
+      "title": "NoSQL (MongoDB & Redis) · Flashcards",
+      "description": "Study 15 flashcards on NoSQL (MongoDB & Redis) for Node.js interviews.",
+      "body": "Study 15 flashcards on NoSQL (MongoDB & Redis) for Node.js interviews."
+    },
+    {
+      "path": "/flashcards/orm-odm",
+      "title": "ORM/ODM (Prisma, Drizzle, TypeORM, Mongoose) · Flashcards",
+      "description": "Study 15 flashcards on ORM/ODM (Prisma, Drizzle, TypeORM, Mongoose) for Node.js interviews.",
+      "body": "Study 15 flashcards on ORM/ODM (Prisma, Drizzle, TypeORM, Mongoose) for Node.js interviews."
+    },
+    {
+      "path": "/flashcards/modules-tooling",
+      "title": "Package Management & Tooling · Flashcards",
+      "description": "Study 15 flashcards on Package Management & Tooling for Node.js interviews.",
+      "body": "Study 15 flashcards on Package Management & Tooling for Node.js interviews."
+    },
+    {
+      "path": "/flashcards/messaging-microservices",
+      "title": "Queues, Events & Microservices · Flashcards",
+      "description": "Study 15 flashcards on Queues, Events & Microservices for Node.js interviews.",
+      "body": "Study 15 flashcards on Queues, Events & Microservices for Node.js interviews."
+    },
+    {
+      "path": "/flashcards/streams-buffers",
+      "title": "Streams & Buffers · Flashcards",
+      "description": "Study 15 flashcards on Streams & Buffers for Node.js interviews.",
+      "body": "Study 15 flashcards on Streams & Buffers for Node.js interviews."
+    },
+    {
+      "path": "/flashcards/testing",
+      "title": "Testing & TDD (Jest, Vitest, Playwright) · Flashcards",
+      "description": "Study 15 flashcards on Testing & TDD (Jest, Vitest, Playwright) for Node.js interviews.",
+      "body": "Study 15 flashcards on Testing & TDD (Jest, Vitest, Playwright) for Node.js interviews."
+    },
+    {
+      "path": "/flashcards/typescript",
+      "title": "TypeScript · Flashcards",
+      "description": "Study 15 flashcards on TypeScript for Node.js interviews.",
+      "body": "Study 15 flashcards on TypeScript for Node.js interviews."
+    },
+    {
+      "path": "/challenges/easy",
+      "title": "Easy Challenges · NodeTeacher",
+      "description": "20 easy Node.js coding challenges with acceptance criteria and solutions.",
+      "body": "20 easy Node.js coding challenges with acceptance criteria and solutions."
+    },
+    {
+      "path": "/challenges/easy/01-fizzbuzz",
+      "title": "FizzBuzz · Easy",
+      "description": "Easy Node.js challenge: FizzBuzz. Practice with acceptance criteria and a solution walkthrough.",
+      "body": "Easy Node.js challenge: FizzBuzz. Practice with acceptance criteria and a solution walkthrough.\n\nFizzBuzz\n\nDifficulty: easy  \nTopics: control-flow, loops\n\nLearning goals\n\n- Practice modulo and branching\n- Return an array from a pure function\n\nChallenge\n\nImplement fizzbuzz(n: number): string[] that returns values from 1 through n inclusive. Multiples of 3 become \"Fizz\", multiples of 5 become \"Buzz\", multiples of both become \"FizzBuzz\", otherwise the number as a string.\n\nRequirements\n\n1. Return exactly n items\n2. 15 maps to FizzBuzz\n3. 1 maps to \"1\"\n4. Do not print; return the array\n\nStarter hint\n\nImplement in your own Python project (venv + pytest) or a sandbox—e.g. practice/easy/01-fizzbuzz/. Reference write-ups in this repo live under challenges/easy/01-fizzbuzz/ (not loaded by the app).\n\nHints\n\n1. Use % for divisibility\n2. Check 15 before 3 or 5 alone\n3. String(i) for plain numbers\n\nAcceptance criteria\n\n- [ ] Correct FizzBuzz at 15\n  Check that: Correct FizzBuzz at 15\n\n- [ ] Plain numbers as strings\n  Check that: Plain numbers as strings\n\n- [ ] Length equals n\n  Check that: Length equals n\n\nResources\n\n- Node.js docs\n- MDN JavaScript"
+    },
+    {
+      "path": "/challenges/easy/02-string-parsing",
+      "title": "Log Line Parser · Easy",
+      "description": "Easy Node.js challenge: Log Line Parser. Practice with acceptance criteria and a solution walkthrough.",
+      "body": "Easy Node.js challenge: Log Line Parser. Practice with acceptance criteria and a solution walkthrough.\n\nLog Line Parser\n\nDifficulty: easy  \nTopics: strings, parsing\n\nLearning goals\n\n- Split and validate text\n- Return structured objects\n\nChallenge\n\nParse log lines like [ERROR] disk full into { level: \"ERROR\", message: \"disk full\" }. Lines without a bracketed level should throw.\n\nRequirements\n\n1. Level is uppercase inside brackets\n2. Message is trimmed\n3. Invalid format throws Error\n\nStarter hint\n\nImplement in your own Python project (venv + pytest) or a sandbox—e.g. practice/easy/02-string-parsing/. Reference write-ups in this repo live under challenges/easy/02-string-parsing/ (not loaded by the app).\n\nHints\n\n1. line.startsWith(\"[\")\n2. indexOf(\"]\")\n3. trim the message\n\nAcceptance criteria\n\n- [ ] Valid line parses\n  Check that: Valid line parses\n\n- [ ] Whitespace trimmed\n  Check that: Whitespace trimmed\n\n- [ ] Bad line throws\n  Check that: Bad line throws\n\nResources\n\n- Node.js docs\n- MDN JavaScript"
+    },
+    {
+      "path": "/challenges/easy/03-file-line-counter",
+      "title": "File Line Counter · Easy",
+      "description": "Easy Node.js challenge: File Line Counter. Practice with acceptance criteria and a solution walkthrough.",
+      "body": "Easy Node.js challenge: File Line Counter. Practice with acceptance criteria and a solution walkthrough.\n\nFile Line Counter\n\nDifficulty: easy  \nTopics: files, fs\n\nLearning goals\n\n- Read text files with fs/promises\n- Count non-empty lines\n\nChallenge\n\nWrite countLines(filePath: string): Promise<number> that returns how many non-empty lines a UTF-8 text file contains.\n\nRequirements\n\n1. Use fs/promises\n2. Ignore blank lines\n3. Reject if file missing\n\nStarter hint\n\nImplement in your own Python project (venv + pytest) or a sandbox—e.g. practice/easy/03-file-line-counter/. Reference write-ups in this repo live under challenges/easy/03-file-line-counter/ (not loaded by the app).\n\nHints\n\n1. readFile(path, \"utf8\")\n2. split lines\n3. line.trim()\n\nAcceptance criteria\n\n- [ ] Counts non-empty lines\n  Check that: Counts non-empty lines\n\n- [ ] Empty file returns 0\n  Check that: Empty file returns 0\n\n- [ ] Missing file rejects\n  Check that: Missing file rejects\n\nResources\n\n- Node.js docs\n- MDN JavaScript"
+    },
+    {
+      "path": "/challenges/easy/04-json-config",
+      "title": "JSON Config Loader · Easy",
+      "description": "Easy Node.js challenge: JSON Config Loader. Practice with acceptance criteria and a solution walkthrough.",
+      "body": "Easy Node.js challenge: JSON Config Loader. Practice with acceptance criteria and a solution walkthrough.\n\nJSON Config Loader\n\nDifficulty: easy  \nTopics: json, fs\n\nLearning goals\n\n- Parse JSON safely\n- Validate required keys\n\nChallenge\n\nLoad a JSON config file and require keys port (number) and host (string). Throw on missing keys or invalid JSON.\n\nRequirements\n\n1. Return { port, host }\n2. Invalid JSON throws\n3. Missing keys throw\n\nStarter hint\n\nImplement in your own Python project (venv + pytest) or a sandbox—e.g. practice/easy/04-json-config/. Reference write-ups in this repo live under challenges/easy/04-json-config/ (not loaded by the app).\n\nHints\n\n1. JSON.parse\n2. typeof checks\n3. Number.isFinite\n\nAcceptance criteria\n\n- [ ] Valid config loads\n  Check that: Valid config loads\n\n- [ ] Bad JSON throws\n  Check that: Bad JSON throws\n\n- [ ] Missing port throws\n  Check that: Missing port throws\n\nResources\n\n- Node.js docs\n- MDN JavaScript"
+    },
+    {
+      "path": "/challenges/easy/05-cli-args",
+      "title": "CLI Args with parseArgs · Easy",
+      "description": "Easy Node.js challenge: CLI Args with parseArgs. Practice with acceptance criteria and a solution walkthrough.",
+      "body": "Easy Node.js challenge: CLI Args with parseArgs. Practice with acceptance criteria and a solution walkthrough.\n\nCLI Args with parseArgs\n\nDifficulty: easy  \nTopics: cli, util\n\nLearning goals\n\n- Use util.parseArgs\n- Support flags and positionals\n\nChallenge\n\nParse node app.js --name Ada greet into { name: \"Ada\", command: \"greet\" } using util.parseArgs.\n\nRequirements\n\n1. Use node:util parseArgs\n2. Require --name\n3. First positional is command\n\nStarter hint\n\nImplement in your own Python project (venv + pytest) or a sandbox—e.g. practice/easy/05-cli-args/. Reference write-ups in this repo live under challenges/easy/05-cli-args/ (not loaded by the app).\n\nHints\n\n1. options: { name: { type: \"string\" } }\n2. allowPositionals: true\n\nAcceptance criteria\n\n- [ ] Parses --name\n  Check that: Parses --name\n\n- [ ] Reads command positional\n  Check that: Reads command positional\n\n- [ ] Missing name throws\n  Check that: Missing name throws\n\nResources\n\n- Node.js docs\n- MDN JavaScript"
+    },
+    {
+      "path": "/challenges/easy/06-fetch-client",
+      "title": "Fetch JSON Client · Easy",
+      "description": "Easy Node.js challenge: Fetch JSON Client. Practice with acceptance criteria and a solution walkthrough.",
+      "body": "Easy Node.js challenge: Fetch JSON Client. Practice with acceptance criteria and a solution walkthrough.\n\nFetch JSON Client\n\nDifficulty: easy  \nTopics: http, fetch\n\nLearning goals\n\n- Use global fetch\n- Handle non-OK responses\n\nChallenge\n\nImplement getJson<T>(url: string): Promise<T> that fetches JSON and throws if !response.ok.\n\nRequirements\n\n1. Use fetch\n2. Parse JSON body\n3. Throw with status on errors\n\nStarter hint\n\nImplement in your own Python project (venv + pytest) or a sandbox—e.g. practice/easy/06-fetch-client/. Reference write-ups in this repo live under challenges/easy/06-fetch-client/ (not loaded by the app).\n\nHints\n\n1. await fetch(url)\n2. response.ok\n3. response.json()\n\nAcceptance criteria\n\n- [ ] Returns parsed JSON\n  Check that: Returns parsed JSON\n\n- [ ] Throws on 404\n  Check that: Throws on 404\n\n- [ ] Sets Accept header optional\n  Check that: Sets Accept header optional\n\nResources\n\n- Node.js docs\n- MDN JavaScript"
+    },
+    {
+      "path": "/challenges/easy/07-http-hello",
+      "title": "HTTP Hello Server · Easy",
+      "description": "Easy Node.js challenge: HTTP Hello Server. Practice with acceptance criteria and a solution walkthrough.",
+      "body": "Easy Node.js challenge: HTTP Hello Server. Practice with acceptance criteria and a solution walkthrough.\n\nHTTP Hello Server\n\nDifficulty: easy  \nTopics: http, server\n\nLearning goals\n\n- Create a tiny HTTP server\n- Return JSON\n\nChallenge\n\nCreate createHelloServer() using node:http that responds to GET / with { message: \"hello\" } and 404 otherwise.\n\nRequirements\n\n1. Use createServer\n2. Content-Type application/json\n3. 404 for other paths\n\nStarter hint\n\nImplement in your own Python project (venv + pytest) or a sandbox—e.g. practice/easy/07-http-hello/. Reference write-ups in this repo live under challenges/easy/07-http-hello/ (not loaded by the app).\n\nHints\n\n1. req.url\n2. res.writeHead\n3. res.end(JSON.stringify(...))\n\nAcceptance criteria\n\n- [ ] GET / returns hello JSON\n  Check that: GET / returns hello JSON\n\n- [ ] Other paths 404\n  Check that: Other paths 404\n\n- [ ] JSON content-type\n  Check that: JSON content-type\n\nResources\n\n- Node.js docs\n- MDN JavaScript"
+    },
+    {
+      "path": "/challenges/easy/08-env-config",
+      "title": "Environment Config · Easy",
+      "description": "Easy Node.js challenge: Environment Config. Practice with acceptance criteria and a solution walkthrough.",
+      "body": "Easy Node.js challenge: Environment Config. Practice with acceptance criteria and a solution walkthrough.\n\nEnvironment Config\n\nDifficulty: easy  \nTopics: env, config\n\nLearning goals\n\n- Read process.env\n- Apply defaults and required keys\n\nChallenge\n\nImplement loadEnv(env = process.env) returning { nodeEnv, port } where port defaults to 3000 and NODE_ENV defaults to development. PORT must be a number if set.\n\nRequirements\n\n1. Default port 3000\n2. Default NODE_ENV development\n3. Invalid PORT throws\n\nStarter hint\n\nImplement in your own Python project (venv + pytest) or a sandbox—e.g. practice/easy/08-env-config/. Reference write-ups in this repo live under challenges/easy/08-env-config/ (not loaded by the app).\n\nHints\n\n1. env.PORT ?? \"3000\"\n2. Number(...)\n3. Number.isFinite\n\nAcceptance criteria\n\n- [ ] Defaults work\n  Check that: Defaults work\n\n- [ ] Custom PORT used\n  Check that: Custom PORT used\n\n- [ ] Bad PORT throws\n  Check that: Bad PORT throws\n\nResources\n\n- Node.js docs\n- MDN JavaScript"
+    },
+    {
+      "path": "/challenges/easy/09-vitest-sum",
+      "title": "Sum with Vitest · Easy",
+      "description": "Easy Node.js challenge: Sum with Vitest. Practice with acceptance criteria and a solution walkthrough.",
+      "body": "Easy Node.js challenge: Sum with Vitest. Practice with acceptance criteria and a solution walkthrough.\n\nSum with Vitest\n\nDifficulty: easy  \nTopics: testing, vitest\n\nLearning goals\n\n- Write a pure function\n- Show a Vitest assertion pattern\n\nChallenge\n\nImplement sum(nums: number[]): number. Solution should include a sample Vitest test in comments.\n\nRequirements\n\n1. Empty array returns 0\n2. Sums numbers\n3. Ignores non-concerns\n\nStarter hint\n\nImplement in your own Python project (venv + pytest) or a sandbox—e.g. practice/easy/09-vitest-sum/. Reference write-ups in this repo live under challenges/easy/09-vitest-sum/ (not loaded by the app).\n\nHints\n\n1. reduce\n2. initial 0\n\nAcceptance criteria\n\n- [ ] sum([]) === 0\n  Check that: sum([]) === 0\n\n- [ ] sum([1,2,3]) === 6\n  Check that: sum([1,2,3]) === 6\n\nResources\n\n- vitest – docs"
+    },
+    {
+      "path": "/challenges/easy/10-buffer-encoding",
+      "title": "Buffer Encoding · Easy",
+      "description": "Easy Node.js challenge: Buffer Encoding. Practice with acceptance criteria and a solution walkthrough.",
+      "body": "Easy Node.js challenge: Buffer Encoding. Practice with acceptance criteria and a solution walkthrough.\n\nBuffer Encoding\n\nDifficulty: easy  \nTopics: buffer, encoding\n\nLearning goals\n\n- Convert between utf8, base64, hex\n- Use Buffer APIs\n\nChallenge\n\nImplement helpers toBase64(text), fromBase64(b64), toHex(text) using Buffer.\n\nRequirements\n\n1. Round-trip utf8 ↔ base64\n2. Hex lowercase\n3. Invalid base64 throws\n\nStarter hint\n\nImplement in your own Python project (venv + pytest) or a sandbox—e.g. practice/easy/10-buffer-encoding/. Reference write-ups in this repo live under challenges/easy/10-buffer-encoding/ (not loaded by the app).\n\nHints\n\n1. Buffer.from(text, \"utf8\")\n2. buf.toString(\"base64\")\n\nAcceptance criteria\n\n- [ ] Round-trip works\n  Check that: Round-trip works\n\n- [ ] Hex encodes\n  Check that: Hex encodes\n\n- [ ] Bad input handled\n  Check that: Bad input handled\n\nResources\n\n- Node.js docs\n- MDN JavaScript"
+    },
+    {
+      "path": "/challenges/easy/11-stream-lines",
+      "title": "Stream Lines · Easy",
+      "description": "Easy Node.js challenge: Stream Lines. Practice with acceptance criteria and a solution walkthrough.",
+      "body": "Easy Node.js challenge: Stream Lines. Practice with acceptance criteria and a solution walkthrough.\n\nStream Lines\n\nDifficulty: easy  \nTopics: streams, readline\n\nLearning goals\n\n- Read a Readable line by line\n- Collect non-empty lines\n\nChallenge\n\nImplement async function readLines(stream: NodeJS.ReadableStream): Promise<string[]> using readline.\n\nRequirements\n\n1. Use node:readline\n2. Skip empty lines\n3. Resolve when stream ends\n\nStarter hint\n\nImplement in your own Python project (venv + pytest) or a sandbox—e.g. practice/easy/11-stream-lines/. Reference write-ups in this repo live under challenges/easy/11-stream-lines/ (not loaded by the app).\n\nHints\n\n1. readline.createInterface\n2. for await (const line of rl)\n\nAcceptance criteria\n\n- [ ] Collects lines\n  Check that: Collects lines\n\n- [ ] Skips blanks\n  Check that: Skips blanks\n\n- [ ] Completes on end\n  Check that: Completes on end\n\nResources\n\n- streams – docs"
+    },
+    {
+      "path": "/challenges/easy/12-retry-helper",
+      "title": "Async Retry Helper · Easy",
+      "description": "Easy Node.js challenge: Async Retry Helper. Practice with acceptance criteria and a solution walkthrough.",
+      "body": "Easy Node.js challenge: Async Retry Helper. Practice with acceptance criteria and a solution walkthrough.\n\nAsync Retry Helper\n\nDifficulty: easy  \nTopics: async, reliability\n\nLearning goals\n\n- Retry failed async work\n- Simple backoff\n\nChallenge\n\nImplement retry<T>(fn, { retries, delayMs }) that retries on throw with linear delay.\n\nRequirements\n\n1. Attempt at least once\n2. Wait delayMs between tries\n3. Rethrow last error\n\nStarter hint\n\nImplement in your own Python project (venv + pytest) or a sandbox—e.g. practice/easy/12-retry-helper/. Reference write-ups in this repo live under challenges/easy/12-retry-helper/ (not loaded by the app).\n\nHints\n\n1. for loop\n2. await new Promise(r => setTimeout(r, delayMs))\n\nAcceptance criteria\n\n- [ ] Succeeds without retry\n  Check that: Succeeds without retry\n\n- [ ] Retries then succeeds\n  Check that: Retries then succeeds\n\n- [ ] Exhausts and throws\n  Check that: Exhausts and throws\n\nResources\n\n- Node.js docs\n- MDN JavaScript"
+    },
+    {
+      "path": "/challenges/easy/13-map-set-unique",
+      "title": "Unique by Key · Easy",
+      "description": "Easy Node.js challenge: Unique by Key. Practice with acceptance criteria and a solution walkthrough.",
+      "body": "Easy Node.js challenge: Unique by Key. Practice with acceptance criteria and a solution walkthrough.\n\nUnique by Key\n\nDifficulty: easy  \nTopics: collections, map\n\nLearning goals\n\n- Dedupe with Map\n- Preserve last-write wins\n\nChallenge\n\nImplement uniqueBy<T>(items: T[], keyFn: (t: T) => string): T[] keeping the last item per key.\n\nRequirements\n\n1. Last duplicate wins\n2. Stable among unique keys\n3. Empty → []\n\nStarter hint\n\nImplement in your own Python project (venv + pytest) or a sandbox—e.g. practice/easy/13-map-set-unique/. Reference write-ups in this repo live under challenges/easy/13-map-set-unique/ (not loaded by the app).\n\nHints\n\n1. new Map\n2. map.set(key, item)\n3. Array.from(map.values())\n\nAcceptance criteria\n\n- [ ] Dedupes by key\n  Check that: Dedupes by key\n\n- [ ] Last wins\n  Check that: Last wins\n\n- [ ] Empty ok\n  Check that: Empty ok\n\nResources\n\n- Node.js docs\n- MDN JavaScript"
+    },
+    {
+      "path": "/challenges/easy/14-url-search-params",
+      "title": "URL Search Params · Easy",
+      "description": "Easy Node.js challenge: URL Search Params. Practice with acceptance criteria and a solution walkthrough.",
+      "body": "Easy Node.js challenge: URL Search Params. Practice with acceptance criteria and a solution walkthrough.\n\nURL Search Params\n\nDifficulty: easy  \nTopics: url, http\n\nLearning goals\n\n- Build and parse URLs\n- Use URLSearchParams\n\nChallenge\n\nImplement buildUrl(base, query) and getParam(url, key) using the URL API.\n\nRequirements\n\n1. Merge query object\n2. Encode values\n3. getParam returns null if missing\n\nStarter hint\n\nImplement in your own Python project (venv + pytest) or a sandbox—e.g. practice/easy/14-url-search-params/. Reference write-ups in this repo live under challenges/easy/14-url-search-params/ (not loaded by the app).\n\nHints\n\n1. new URL(base)\n2. url.searchParams.set\n3. searchParams.get\n\nAcceptance criteria\n\n- [ ] Builds query string\n  Check that: Builds query string\n\n- [ ] Reads param\n  Check that: Reads param\n\n- [ ] Missing → null\n  Check that: Missing → null\n\nResources\n\n- Node.js docs\n- MDN JavaScript"
+    },
+    {
+      "path": "/challenges/easy/15-simple-logger",
+      "title": "Simple Logger · Easy",
+      "description": "Easy Node.js challenge: Simple Logger. Practice with acceptance criteria and a solution walkthrough.",
+      "body": "Easy Node.js challenge: Simple Logger. Practice with acceptance criteria and a solution walkthrough.\n\nSimple Logger\n\nDifficulty: easy  \nTopics: logging\n\nLearning goals\n\n- Structured log lines\n- Level filtering\n\nChallenge\n\nCreate createLogger(level) with methods info/warn/error that print JSON lines if level allows.\n\nRequirements\n\n1. Levels: debug < info < warn < error\n2. JSON with level,msg,time\n3. Respect min level\n\nStarter hint\n\nImplement in your own Python project (venv + pytest) or a sandbox—e.g. practice/easy/15-simple-logger/. Reference write-ups in this repo live under challenges/easy/15-simple-logger/ (not loaded by the app).\n\nHints\n\n1. Rank levels numerically\n2. console.log(JSON.stringify(...))\n\nAcceptance criteria\n\n- [ ] Filters debug when min=info\n  Check that: Filters debug when min=info\n\n- [ ] Includes timestamp\n  Check that: Includes timestamp\n\n- [ ] JSON shape\n  Check that: JSON shape\n\nResources\n\n- Node.js docs\n- MDN JavaScript"
+    },
+    {
+      "path": "/challenges/easy/16-zod-parse",
+      "title": "Schema Parse (Zod-style) · Easy",
+      "description": "Easy Node.js challenge: Schema Parse (Zod-style). Practice with acceptance criteria and a solution walkthrough.",
+      "body": "Easy Node.js challenge: Schema Parse (Zod-style). Practice with acceptance criteria and a solution walkthrough.\n\nSchema Parse (Zod-style)\n\nDifficulty: easy  \nTopics: validation, typescript\n\nLearning goals\n\n- Validate unknown input\n- Return typed result\n\nChallenge\n\nImplement parseUser(input: unknown): { id: string; age: number } that validates shape (manual or zod-like). Throw on invalid.\n\nRequirements\n\n1. id non-empty string\n2. age finite number >= 0\n3. Throw Error on invalid\n\nStarter hint\n\nImplement in your own Python project (venv + pytest) or a sandbox—e.g. practice/easy/16-zod-parse/. Reference write-ups in this repo live under challenges/easy/16-zod-parse/ (not loaded by the app).\n\nHints\n\n1. typeof object checks\n2. Array.isArray guard\n\nAcceptance criteria\n\n- [ ] Valid user passes\n  Check that: Valid user passes\n\n- [ ] Missing id throws\n  Check that: Missing id throws\n\n- [ ] Negative age throws\n  Check that: Negative age throws\n\nResources\n\n- typescript – docs"
+    },
+    {
+      "path": "/challenges/easy/17-esm-module",
+      "title": "ESM Utilities · Easy",
+      "description": "Easy Node.js challenge: ESM Utilities. Practice with acceptance criteria and a solution walkthrough.",
+      "body": "Easy Node.js challenge: ESM Utilities. Practice with acceptance criteria and a solution walkthrough.\n\nESM Utilities\n\nDifficulty: easy  \nTopics: modules, esm\n\nLearning goals\n\n- Export named functions\n- Compose imports\n\nChallenge\n\nImplement math.ts exports add and mul, and compute(a,b) = add(a, mul(a,b)) in the same module style.\n\nRequirements\n\n1. Named exports\n2. compute uses add and mul\n3. No default export required\n\nStarter hint\n\nImplement in your own Python project (venv + pytest) or a sandbox—e.g. practice/easy/17-esm-module/. Reference write-ups in this repo live under challenges/easy/17-esm-module/ (not loaded by the app).\n\nHints\n\n1. return a + b\n2. compute = add(a, mul(a,b))\n\nAcceptance criteria\n\n- [ ] add works\n  Check that: add works\n\n- [ ] mul works\n  Check that: mul works\n\n- [ ] compute(2,3) === 8\n  Check that: compute(2,3) === 8\n\nResources\n\n- Node.js docs\n- MDN JavaScript"
+    },
+    {
+      "path": "/challenges/easy/18-path-safe",
+      "title": "Safe Path Join · Easy",
+      "description": "Easy Node.js challenge: Safe Path Join. Practice with acceptance criteria and a solution walkthrough.",
+      "body": "Easy Node.js challenge: Safe Path Join. Practice with acceptance criteria and a solution walkthrough.\n\nSafe Path Join\n\nDifficulty: easy  \nTopics: path, security\n\nLearning goals\n\n- Join paths safely\n- Prevent path traversal\n\nChallenge\n\nImplement safeJoin(root, userPath) using path that resolves under root or throws if the result escapes root.\n\nRequirements\n\n1. Use node:path\n2. Reject .. escape\n3. Return absolute path under root\n\nStarter hint\n\nImplement in your own Python project (venv + pytest) or a sandbox—e.g. practice/easy/18-path-safe/. Reference write-ups in this repo live under challenges/easy/18-path-safe/ (not loaded by the app).\n\nHints\n\n1. path.resolve(root, userPath)\n2. check resolved.startsWith(rootResolved)\n\nAcceptance criteria\n\n- [ ] Joins normal paths\n  Check that: Joins normal paths\n\n- [ ] Rejects ../escape\n  Check that: Rejects ../escape\n\n- [ ] Absolute result\n  Check that: Absolute result\n\nResources\n\n- Node.js docs\n- MDN JavaScript"
+    },
+    {
+      "path": "/challenges/easy/19-typescript-util",
+      "title": "Typed Pick Utility · Easy",
+      "description": "Easy Node.js challenge: Typed Pick Utility. Practice with acceptance criteria and a solution walkthrough.",
+      "body": "Easy Node.js challenge: Typed Pick Utility. Practice with acceptance criteria and a solution walkthrough.\n\nTyped Pick Utility\n\nDifficulty: easy  \nTopics: typescript, generics\n\nLearning goals\n\n- Write a generic pick\n- Preserve key types\n\nChallenge\n\nImplement pick<T, K extends keyof T>(obj: T, keys: K[]): Pick<T, K>.\n\nRequirements\n\n1. Only copies listed keys\n2. Type-safe return\n3. Ignores missing safely\n\nStarter hint\n\nImplement in your own Python project (venv + pytest) or a sandbox—e.g. practice/easy/19-typescript-util/. Reference write-ups in this repo live under challenges/easy/19-typescript-util/ (not loaded by the app).\n\nHints\n\n1. Partial build then cast\n2. for...of keys\n\nAcceptance criteria\n\n- [ ] Picks keys\n  Check that: Picks keys\n\n- [ ] Types compile\n  Check that: Types compile\n\n- [ ] Empty keys → {}\n  Check that: Empty keys → {}\n\nResources\n\n- typescript – docs"
+    },
+    {
+      "path": "/challenges/easy/20-git-checklist",
+      "title": "PR Checklist Validator · Easy",
+      "description": "Easy Node.js challenge: PR Checklist Validator. Practice with acceptance criteria and a solution walkthrough.",
+      "body": "Easy Node.js challenge: PR Checklist Validator. Practice with acceptance criteria and a solution walkthrough.\n\nPR Checklist Validator\n\nDifficulty: easy  \nTopics: git, process\n\nLearning goals\n\n- Encode Git hygiene as validation\n- Return actionable errors\n\nChallenge\n\nValidate a PR checklist object: branch matches feature|fix|chore/*, testsPassed true, description length >= 20.\n\nRequirements\n\n1. Return { ok: true } or { ok: false, errors: string[] }\n2. Collect all errors\n3. Branch regex\n\nStarter hint\n\nImplement in your own Python project (venv + pytest) or a sandbox—e.g. practice/easy/20-git-checklist/. Reference write-ups in this repo live under challenges/easy/20-git-checklist/ (not loaded by the app).\n\nHints\n\n1. /^(feature|fix|chore)\\//\n2. errors.push\n3. description.trim().length\n\nAcceptance criteria\n\n- [ ] Valid PR ok\n  Check that: Valid PR ok\n\n- [ ] Bad branch errors\n  Check that: Bad branch errors\n\n- [ ] Multiple errors collected\n  Check that: Multiple errors collected\n\nResources\n\n- Node.js docs\n- MDN JavaScript"
+    },
+    {
+      "path": "/challenges/medium",
+      "title": "Medium Challenges · NodeTeacher",
+      "description": "28 medium Node.js coding challenges with acceptance criteria and solutions.",
+      "body": "28 medium Node.js coding challenges with acceptance criteria and solutions."
+    },
+    {
+      "path": "/challenges/medium/01-express-crud",
+      "title": "Express CRUD Router · Medium",
+      "description": "Medium Node.js challenge: Express CRUD Router. Practice with acceptance criteria and a solution walkthrough.",
+      "body": "Medium Node.js challenge: Express CRUD Router. Practice with acceptance criteria and a solution walkthrough.\n\nExpress CRUD Router\n\nDifficulty: medium  \nTopics: express, rest\n\nLearning goals\n\n- Implement Express CRUD router\n- Keep the core pattern clear and testable\n\nChallenge\n\nBuild a focused Express CRUD router for Node.js interviews. Prefer a small, readable module over a full app scaffold.\n\nRequirements\n\n1. TypeScript or modern ESM\n2. Clear exports for the core API\n3. Handle the happy path and one failure mode\n\nStarter hint\n\nImplement in your own Python project (venv + pytest) or a sandbox—e.g. practice/medium/01-express-crud/. Reference write-ups in this repo live under challenges/medium/01-express-crud/ (not loaded by the app).\n\nHints\n\n1. Keep modules small\n2. Prefer dependency injection for testability\n3. Document assumptions in comments\n\nAcceptance criteria\n\n- [ ] Core Express CRUD router works\n  Check that: Core Express CRUD router works\n\n- [ ] Failure path is explicit\n  Check that: Failure path is explicit\n\n- [ ] Exports are usable from tests\n  Check that: Exports are usable from tests\n\nResources\n\n- express – docs"
+    },
+    {
+      "path": "/challenges/medium/02-fastify-plugin",
+      "title": "Fastify Plugin · Medium",
+      "description": "Medium Node.js challenge: Fastify Plugin. Practice with acceptance criteria and a solution walkthrough.",
+      "body": "Medium Node.js challenge: Fastify Plugin. Practice with acceptance criteria and a solution walkthrough.\n\nFastify Plugin\n\nDifficulty: medium  \nTopics: fastify, plugins\n\nLearning goals\n\n- Implement Fastify plugin with encapsulation\n- Keep the core pattern clear and testable\n\nChallenge\n\nBuild a focused Fastify plugin with encapsulation for Node.js interviews. Prefer a small, readable module over a full app scaffold.\n\nRequirements\n\n1. TypeScript or modern ESM\n2. Clear exports for the core API\n3. Handle the happy path and one failure mode\n\nStarter hint\n\nImplement in your own Python project (venv + pytest) or a sandbox—e.g. practice/medium/02-fastify-plugin/. Reference write-ups in this repo live under challenges/medium/02-fastify-plugin/ (not loaded by the app).\n\nHints\n\n1. Keep modules small\n2. Prefer dependency injection for testability\n3. Document assumptions in comments\n\nAcceptance criteria\n\n- [ ] Core Fastify plugin with encapsulation works\n  Check that: Core Fastify plugin with encapsulation works\n\n- [ ] Failure path is explicit\n  Check that: Failure path is explicit\n\n- [ ] Exports are usable from tests\n  Check that: Exports are usable from tests\n\nResources\n\n- fastify – docs"
+    }
+  ]
+}

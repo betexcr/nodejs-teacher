@@ -1,0 +1,310 @@
+{
+  "generated": "2026-07-10",
+  "items": [
+    {
+      "path": "/interview-questions/01-fizzbuzz",
+      "difficulty": "easy",
+      "title": "FizzBuzz"
+    },
+    {
+      "path": "/interview-questions/02-string-parsing",
+      "difficulty": "easy",
+      "title": "Log Line Parser"
+    },
+    {
+      "path": "/interview-questions/03-file-line-counter",
+      "difficulty": "easy",
+      "title": "File Line Counter"
+    },
+    {
+      "path": "/interview-questions/04-json-config",
+      "difficulty": "easy",
+      "title": "JSON Config Loader"
+    },
+    {
+      "path": "/interview-questions/05-cli-args",
+      "difficulty": "easy",
+      "title": "CLI Args with parseArgs"
+    },
+    {
+      "path": "/interview-questions/06-fetch-client",
+      "difficulty": "easy",
+      "title": "Fetch JSON Client"
+    },
+    {
+      "path": "/interview-questions/07-http-hello",
+      "difficulty": "easy",
+      "title": "HTTP Hello Server"
+    },
+    {
+      "path": "/interview-questions/08-env-config",
+      "difficulty": "easy",
+      "title": "Environment Config"
+    },
+    {
+      "path": "/interview-questions/09-vitest-sum",
+      "difficulty": "easy",
+      "title": "Sum with Vitest"
+    },
+    {
+      "path": "/interview-questions/10-buffer-encoding",
+      "difficulty": "easy",
+      "title": "Buffer Encoding"
+    },
+    {
+      "path": "/interview-questions/11-stream-lines",
+      "difficulty": "easy",
+      "title": "Stream Lines"
+    },
+    {
+      "path": "/interview-questions/12-retry-helper",
+      "difficulty": "easy",
+      "title": "Async Retry Helper"
+    },
+    {
+      "path": "/interview-questions/13-map-set-unique",
+      "difficulty": "easy",
+      "title": "Unique by Key"
+    },
+    {
+      "path": "/interview-questions/14-url-search-params",
+      "difficulty": "easy",
+      "title": "URL Search Params"
+    },
+    {
+      "path": "/interview-questions/15-simple-logger",
+      "difficulty": "easy",
+      "title": "Simple Logger"
+    },
+    {
+      "path": "/interview-questions/16-zod-parse",
+      "difficulty": "easy",
+      "title": "Schema Parse (Zod-style)"
+    },
+    {
+      "path": "/interview-questions/17-esm-module",
+      "difficulty": "easy",
+      "title": "ESM Utilities"
+    },
+    {
+      "path": "/interview-questions/18-path-safe",
+      "difficulty": "easy",
+      "title": "Safe Path Join"
+    },
+    {
+      "path": "/interview-questions/19-typescript-util",
+      "difficulty": "easy",
+      "title": "Typed Pick Utility"
+    },
+    {
+      "path": "/interview-questions/20-git-checklist",
+      "difficulty": "easy",
+      "title": "PR Checklist Validator"
+    },
+    {
+      "path": "/interview-questions/01-express-crud",
+      "difficulty": "medium",
+      "title": "Express CRUD Router"
+    },
+    {
+      "path": "/interview-questions/02-fastify-plugin",
+      "difficulty": "medium",
+      "title": "Fastify Plugin"
+    },
+    {
+      "path": "/interview-questions/03-nestjs-module",
+      "difficulty": "medium",
+      "title": "NestJS Module Sketch"
+    },
+    {
+      "path": "/interview-questions/04-prisma-queries",
+      "difficulty": "medium",
+      "title": "Prisma Query Helpers"
+    },
+    {
+      "path": "/interview-questions/05-mongoose-model",
+      "difficulty": "medium",
+      "title": "Mongoose Model Shape"
+    },
+    {
+      "path": "/interview-questions/06-redis-cache",
+      "difficulty": "medium",
+      "title": "Redis Cache Wrapper"
+    },
+    {
+      "path": "/interview-questions/07-jwt-middleware",
+      "difficulty": "medium",
+      "title": "JWT Auth Middleware"
+    },
+    {
+      "path": "/interview-questions/08-refresh-tokens",
+      "difficulty": "medium",
+      "title": "Refresh Token Rotation"
+    },
+    {
+      "path": "/interview-questions/09-openapi-spec",
+      "difficulty": "medium",
+      "title": "OpenAPI Route Meta"
+    },
+    {
+      "path": "/interview-questions/10-graphql-resolver",
+      "difficulty": "medium",
+      "title": "GraphQL Resolver"
+    },
+    {
+      "path": "/interview-questions/11-websocket-chat",
+      "difficulty": "medium",
+      "title": "WebSocket Room Hub"
+    },
+    {
+      "path": "/interview-questions/12-bullmq-worker",
+      "difficulty": "medium",
+      "title": "BullMQ Job Processor"
+    },
+    {
+      "path": "/interview-questions/13-sqs-consumer",
+      "difficulty": "medium",
+      "title": "SQS Message Handler"
+    },
+    {
+      "path": "/interview-questions/14-kafka-consumer",
+      "difficulty": "medium",
+      "title": "Kafka Consumer Offset"
+    },
+    {
+      "path": "/interview-questions/15-multipart-upload",
+      "difficulty": "medium",
+      "title": "Multipart Upload Guard"
+    },
+    {
+      "path": "/interview-questions/16-rate-limiter",
+      "difficulty": "medium",
+      "title": "Token Bucket Limiter"
+    },
+    {
+      "path": "/interview-questions/17-repository-pattern",
+      "difficulty": "medium",
+      "title": "User Repository Port"
+    },
+    {
+      "path": "/interview-questions/18-factory-strategy",
+      "difficulty": "medium",
+      "title": "Notifier Factory"
+    },
+    {
+      "path": "/interview-questions/19-pino-request-id",
+      "difficulty": "medium",
+      "title": "Pino Request ID Middleware"
+    },
+    {
+      "path": "/interview-questions/20-zod-config",
+      "difficulty": "medium",
+      "title": "Zod Env Config"
+    },
+    {
+      "path": "/interview-questions/21-dockerized-api",
+      "difficulty": "medium",
+      "title": "Docker Compose API Stack"
+    },
+    {
+      "path": "/interview-questions/22-tsup-library",
+      "difficulty": "medium",
+      "title": "tsup Library Build"
+    },
+    {
+      "path": "/interview-questions/23-vitest-playwright",
+      "difficulty": "medium",
+      "title": "API Test with Supertest"
+    },
+    {
+      "path": "/interview-questions/24-worker-threads",
+      "difficulty": "medium",
+      "title": "Worker Thread Pool Sketch"
+    },
+    {
+      "path": "/interview-questions/25-child-process",
+      "difficulty": "medium",
+      "title": "Child Process Runner"
+    },
+    {
+      "path": "/interview-questions/26-domain-events",
+      "difficulty": "medium",
+      "title": "Domain Event Bus"
+    },
+    {
+      "path": "/interview-questions/27-clean-architecture",
+      "difficulty": "medium",
+      "title": "Clean Architecture Use Case"
+    },
+    {
+      "path": "/interview-questions/28-grpc-stub",
+      "difficulty": "medium",
+      "title": "gRPC Unary Handler"
+    },
+    {
+      "path": "/interview-questions/nestjs-rbac",
+      "difficulty": "hard",
+      "title": "NestJS RBAC Guard"
+    },
+    {
+      "path": "/interview-questions/prisma-transactions",
+      "difficulty": "hard",
+      "title": "Prisma Interactive Transaction"
+    },
+    {
+      "path": "/interview-questions/event-driven-orders",
+      "difficulty": "hard",
+      "title": "Event-Driven Order Pipeline"
+    },
+    {
+      "path": "/interview-questions/production-dockerfile",
+      "difficulty": "hard",
+      "title": "Production Dockerfile"
+    },
+    {
+      "path": "/interview-questions/rag-ingest",
+      "difficulty": "hard",
+      "title": "RAG Ingest Pipeline"
+    },
+    {
+      "path": "/interview-questions/structured-llm",
+      "difficulty": "hard",
+      "title": "Structured LLM Output"
+    },
+    {
+      "path": "/interview-questions/opentelemetry",
+      "difficulty": "hard",
+      "title": "OpenTelemetry Span Wrapper"
+    },
+    {
+      "path": "/interview-questions/k8s-health",
+      "difficulty": "hard",
+      "title": "K8s Health Probes"
+    },
+    {
+      "path": "/interview-questions/mcp-server",
+      "difficulty": "very-hard",
+      "title": "MCP Tool Server"
+    },
+    {
+      "path": "/interview-questions/production-rag",
+      "difficulty": "very-hard",
+      "title": "Production RAG Query"
+    },
+    {
+      "path": "/interview-questions/multi-agent",
+      "difficulty": "very-hard",
+      "title": "Multi-Agent Orchestrator"
+    },
+    {
+      "path": "/interview-questions/distributed-scheduler",
+      "difficulty": "very-hard",
+      "title": "Distributed Scheduler"
+    },
+    {
+      "path": "/interview-questions/event-sourcing-cqrs",
+      "difficulty": "very-hard",
+      "title": "Event Sourcing + CQRS"
+    }
+  ]
+}

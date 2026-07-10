@@ -1,0 +1,16 @@
+# NodeTeacher
+
+> Free Node interview prep: coding challenges, flashcards, patterns, and system design guides.
+
+- Site: https://nodeprep.vercel.app
+- Get started: https://nodeprep.vercel.app/get-started
+- Challenges: https://nodeprep.vercel.app/challenges
+- Flashcards: https://nodeprep.vercel.app/flashcards
+- Patterns: https://nodeprep.vercel.app/node-patterns
+- System design: https://nodeprep.vercel.app/system-design
+- FAQ: https://nodeprep.vercel.app/faq
+- About: https://nodeprep.vercel.app/about
+- Blog: https://nodeprep.vercel.app/blog
+- Sitemap: https://nodeprep.vercel.app/sitemap.xml
+
+Also see: PythonTeacher (pythonprep.vercel.app), NodeTeacher (nodeprep.vercel.app), ReactTeacher (reactteacher.vercel.app).

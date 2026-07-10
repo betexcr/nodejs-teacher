@@ -1,5 +1,8 @@
 import { Link, useParams } from 'react-router-dom';
+import { Breadcrumbs } from '../components/Breadcrumbs';
+import { JsonLd } from '../components/JsonLd';
 import { MarkdownView } from '../components/MarkdownView';
+import { RelatedPrepLinks } from '../components/RelatedPrepLinks';
 import { getNodePatternHighlights } from '../data/node-patterns/codeHighlights';
 import { getPatternBySlug } from '../data/node-patterns';
 import { useRouteScrollTop } from '../hooks/useRouteScrollTop';
@@ -24,6 +27,22 @@ export function NodePatternDetailPage() {
 
   return (
     <article className="system-design-detail">
+      <JsonLd
+        learningResource={{
+          name: pattern.pageTitle,
+          description: pattern.subtitle,
+        }}
+        breadcrumbs={[
+          { name: 'Node Patterns', path: '/node-patterns' },
+          { name: pattern.title },
+        ]}
+      />
+      <Breadcrumbs
+        items={[
+          { name: 'Node Patterns', path: '/node-patterns' },
+          { name: pattern.title },
+        ]}
+      />
       <Link to="/node-patterns" className="sd-back-link">
         ← Node Patterns
       </Link>
@@ -34,6 +53,13 @@ export function NodePatternDetailPage() {
           codeHighlightLegend="Key terms in this example"
         />
       </div>
+      <RelatedPrepLinks
+        links={[
+          { href: '/challenges/medium/02-fastify-plugin', label: 'Fastify plugin challenge' },
+          { href: '/flashcards/async-event-loop', label: 'Async event loop flashcards' },
+          { href: '/system-design/rate-limited-api', label: 'Rate-limited API system design' },
+        ]}
+      />
     </article>
   );
 }
