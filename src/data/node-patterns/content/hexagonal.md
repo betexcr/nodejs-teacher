@@ -1,33 +1,26 @@
 # Hexagonal Architecture
 
-## What they are
+## Idea
 
-Hexagonal Architecture is a practical Node.js pattern you will see in production APIs and CLIs. Understanding it helps you design systems that stay testable under load.
+Application core exposes **ports** (interfaces). **Adapters** plug in HTTP, CLI, Prisma, Redis, or tests.
 
-## When to use
+```typescript
+export interface PaymentPort {
+  charge(amount: number, token: string): Promise<Receipt>;
+}
 
-- You need a clear boundary around Hexagonal Architecture concerns
-- Multiple modules must collaborate without tight coupling
-- Failure modes should be explicit and observable
-
-```ts
-// Illustrative sketch — adapt to Express, Fastify, or NestJS
-export async function example() {
-  // Keep I/O at the edges; keep core logic pure where possible
-  return { ok: true as const };
+export class CheckoutService {
+  constructor(private readonly payments: PaymentPort) {}
+  checkout(cart: Cart, token: string) {
+    return this.payments.charge(cart.total, token);
+  }
 }
 ```
 
-## Tradeoffs
+## Testing
 
-| Approach | Pros | Cons |
-|----------|------|------|
-| Ad-hoc code | Fast to write | Hard to test and reuse |
-| Hexagonal Architecture pattern | Clear structure | Slightly more boilerplate |
+In-memory adapter implements PaymentPort â€” no Stripe network in unit tests.
 
-## Guidelines
+## vs Clean Architecture
 
-1. Name the boundary explicitly in modules and folders.
-2. Prefer dependency injection for side effects.
-3. Log correlation IDs across async hops.
-4. Add tests for the failure path, not only the happy path.
+Hexagonal emphasizes symmetric ports for inbound/outbound; clean architecture names layers explicitly. Both achieve testable cores.

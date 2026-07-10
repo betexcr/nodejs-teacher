@@ -1,33 +1,27 @@
 # NestJS Modules
 
-## What they are
+## What it is
 
-NestJS Modules is a practical Node.js pattern you will see in production APIs and CLIs. Understanding it helps you design systems that stay testable under load.
+`@Module` groups providers and controllers. Import `ConfigModule`, `PrismaModule`, feature modules. Export providers other modules need.
 
-## When to use
+## Example
 
-- You need a clear boundary around NestJS Modules concerns
-- Multiple modules must collaborate without tight coupling
-- Failure modes should be explicit and observable
-
-```ts
-// Illustrative sketch — adapt to Express, Fastify, or NestJS
-export async function example() {
-  // Keep I/O at the edges; keep core logic pure where possible
-  return { ok: true as const };
-}
+```typescript
+@Module({
+  imports: [PrismaModule],
+  controllers: [UsersController],
+  providers: [UsersService, UsersRepository],
+  exports: [UsersService],
+})
+export class UsersModule {}
 ```
 
-## Tradeoffs
+## DI rules
 
-| Approach | Pros | Cons |
-|----------|------|------|
-| Ad-hoc code | Fast to write | Hard to test and reuse |
-| NestJS Modules pattern | Clear structure | Slightly more boilerplate |
+- Prefer constructor injection
+- Use interfaces + tokens for test doubles
+- REQUEST-scoped providers for per-request state â€” costly, use sparingly
 
-## Guidelines
+## Interview angle
 
-1. Name the boundary explicitly in modules and folders.
-2. Prefer dependency injection for side effects.
-3. Log correlation IDs across async hops.
-4. Add tests for the failure path, not only the happy path.
+Explain how Nest builds the provider graph at bootstrap and resolves singletons.

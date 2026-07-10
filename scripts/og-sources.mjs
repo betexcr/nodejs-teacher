@@ -117,7 +117,7 @@ export function buildOgSources() {
       subtitle: 'Challenges, flashcards & system design for Node.js interviews',
       accent: '#5FA04E',
       accent2: '#68A063',
-      icon: '🐍',
+      icon: '⬢',
     },
     {
       id: 'get-started',

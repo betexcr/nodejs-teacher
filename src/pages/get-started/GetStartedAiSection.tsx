@@ -5,11 +5,11 @@ const AI_LINKS = [
   { href: '/system-design/rag-qa-api', label: 'RAG Q&A API system design' },
   { href: '/system-design/llm-agent-tools', label: 'LLM Agent with Tools' },
   { href: '/system-design/vector-search', label: 'Vector Search' },
-  { href: '/challenges/hard/05-rag-ingest', label: 'RAG ingestion challenge' },
-  { href: '/challenges/hard/06-structured-llm', label: 'Structured LLM output' },
-  { href: '/challenges/very-hard/01-mcp-server', label: 'MCP server challenge' },
-  { href: '/challenges/very-hard/02-production-rag', label: 'Production RAG' },
-  { href: '/challenges/very-hard/03-multi-agent', label: 'Multi-agent orchestration' },
+  { href: '/challenges/hard/rag-ingest', label: 'RAG ingestion challenge' },
+  { href: '/challenges/hard/structured-llm', label: 'Structured LLM output' },
+  { href: '/challenges/very-hard/mcp-server', label: 'MCP server challenge' },
+  { href: '/challenges/very-hard/production-rag', label: 'Production RAG' },
+  { href: '/challenges/very-hard/multi-agent', label: 'Multi-agent orchestration' },
   { href: '/node-patterns/clean-architecture', label: 'Clean architecture pattern' },
 ];
 

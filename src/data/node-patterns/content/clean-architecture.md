@@ -1,33 +1,26 @@
 # Clean Architecture
 
-## What they are
+## Layers
 
-Clean Architecture is a practical Node.js pattern you will see in production APIs and CLIs. Understanding it helps you design systems that stay testable under load.
+1. **Entities** — business rules
+2. **Use cases** — application orchestration
+3. **Interface adapters** — controllers, presenters, repositories
+4. **Frameworks** — Express, Prisma, AWS SDK
 
-## When to use
+Dependencies point inward — domain never imports Express.
 
-- You need a clear boundary around Clean Architecture concerns
-- Multiple modules must collaborate without tight coupling
-- Failure modes should be explicit and observable
+## Use case example
 
-```ts
-// Illustrative sketch � adapt to Express, Fastify, or NestJS
-export async function example() {
-  // Keep I/O at the edges; keep core logic pure where possible
-  return { ok: true as const };
+```typescript
+export class RegisterUser {
+  constructor(private readonly users: UserRepository) {}
+  async execute(input: { email: string }) {
+    if (await this.users.findByEmail(input.email)) throw new Error('taken');
+    const user = User.create(input.email);
+    await this.users.save(user);
+    return user;
+  }
 }
 ```
 
-## Tradeoffs
-
-| Approach | Pros | Cons |
-|----------|------|------|
-| Ad-hoc code | Fast to write | Hard to test and reuse |
-| Clean Architecture pattern | Clear structure | Slightly more boilerplate |
-
-## Guidelines
-
-1. Name the boundary explicitly in modules and folders.
-2. Prefer dependency injection for side effects.
-3. Log correlation IDs across async hops.
-4. Add tests for the failure path, not only the happy path.
+Controllers parse HTTP; use cases stay framework-agnostic.

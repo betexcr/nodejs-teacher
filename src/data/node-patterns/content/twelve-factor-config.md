@@ -1,33 +1,27 @@
 # Twelve-Factor Config
 
-## What they are
+## Principles
 
-Twelve-Factor Config is a practical Node.js pattern you will see in production APIs and CLIs. Understanding it helps you design systems that stay testable under load.
+- Store config in environment, not code
+- Strict separation of dev/stage/prod
+- Treat backing services as attached resources
 
-## When to use
+## Node example
 
-- You need a clear boundary around Twelve-Factor Config concerns
-- Multiple modules must collaborate without tight coupling
-- Failure modes should be explicit and observable
+```typescript
+import { z } from 'zod';
 
-```ts
-// Illustrative sketch � adapt to Express, Fastify, or NestJS
-export async function example() {
-  // Keep I/O at the edges; keep core logic pure where possible
-  return { ok: true as const };
-}
+const envSchema = z.object({
+  NODE_ENV: z.enum(['development', 'test', 'production']).default('development'),
+  PORT: z.coerce.number().default(3000),
+  DATABASE_URL: z.string().url(),
+});
+
+export const env = envSchema.parse(process.env);
 ```
 
-## Tradeoffs
+## Tips
 
-| Approach | Pros | Cons |
-|----------|------|------|
-| Ad-hoc code | Fast to write | Hard to test and reuse |
-| Twelve-Factor Config pattern | Clear structure | Slightly more boilerplate |
-
-## Guidelines
-
-1. Name the boundary explicitly in modules and folders.
-2. Prefer dependency injection for side effects.
-3. Log correlation IDs across async hops.
-4. Add tests for the failure path, not only the happy path.
+- Never commit `.env` — use `.env.example`
+- Validate on boot — fail fast if misconfigured
+- @nestjs/config and dotenv only in local dev

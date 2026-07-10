@@ -1,33 +1,27 @@
 # Repository & Unit of Work
 
-## What they are
+## What it is
 
-Repository & Unit of Work is a practical Node.js pattern you will see in production APIs and CLIs. Understanding it helps you design systems that stay testable under load.
+Repository hides persistence behind a domain-friendly API. Unit of Work coordinates multiple writes in one transaction (Prisma `$transaction`, TypeORM transaction).
 
-## When to use
+## Example
 
-- You need a clear boundary around Repository & Unit of Work concerns
-- Multiple modules must collaborate without tight coupling
-- Failure modes should be explicit and observable
+```typescript
+export interface OrderRepository {
+  save(order: Order): Promise<void>;
+  findById(id: string): Promise<Order | null>;
+}
 
-```ts
-// Illustrative sketch — adapt to Express, Fastify, or NestJS
-export async function example() {
-  // Keep I/O at the edges; keep core logic pure where possible
-  return { ok: true as const };
+export async function placeOrder(repo: OrderRepository, uow: UnitOfWork, cmd: PlaceOrder) {
+  await uow.run(async () => {
+    const order = Order.create(cmd);
+    await repo.save(order);
+    await uow.outbox.publish(order.domainEvents);
+  });
 }
 ```
 
-## Tradeoffs
+## Benefits
 
-| Approach | Pros | Cons |
-|----------|------|------|
-| Ad-hoc code | Fast to write | Hard to test and reuse |
-| Repository & Unit of Work pattern | Clear structure | Slightly more boilerplate |
-
-## Guidelines
-
-1. Name the boundary explicitly in modules and folders.
-2. Prefer dependency injection for side effects.
-3. Log correlation IDs across async hops.
-4. Add tests for the failure path, not only the happy path.
+- Swap in-memory fakes in unit tests
+- Keep ORM imports out of domain layer

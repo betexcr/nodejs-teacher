@@ -1,33 +1,33 @@
 # Error Handling
 
-## What they are
+## What it is
 
-Error Handling is a practical Node.js pattern you will see in production APIs and CLIs. Understanding it helps you design systems that stay testable under load.
+Distinguish operational errors (bad input, 404) from programmer bugs. Use typed errors at domain boundaries; map them to HTTP responses in framework middleware.
 
-## When to use
+## Example
 
-- You need a clear boundary around Error Handling concerns
-- Multiple modules must collaborate without tight coupling
-- Failure modes should be explicit and observable
+```typescript
+export class AppError extends Error {
+  constructor(
+    message: string,
+    readonly code: string,
+    readonly status: number,
+  ) {
+    super(message);
+  }
+}
 
-```ts
-// Illustrative sketch — adapt to Express, Fastify, or NestJS
-export async function example() {
-  // Keep I/O at the edges; keep core logic pure where possible
-  return { ok: true as const };
+export function errorMiddleware(err: unknown, _req, res, _next) {
+  if (err instanceof AppError) {
+    return res.status(err.status).json({ error: err.code, message: err.message });
+  }
+  console.error(err);
+  res.status(500).json({ error: 'INTERNAL' });
 }
 ```
 
-## Tradeoffs
+## Practices
 
-| Approach | Pros | Cons |
-|----------|------|------|
-| Ad-hoc code | Fast to write | Hard to test and reuse |
-| Error Handling pattern | Clear structure | Slightly more boilerplate |
-
-## Guidelines
-
-1. Name the boundary explicitly in modules and folders.
-2. Prefer dependency injection for side effects.
-3. Log correlation IDs across async hops.
-4. Add tests for the failure path, not only the happy path.
+- Never swallow `await` rejections in servers â€” use `unhandledRejection` logging
+- Wrap async route handlers to call `next(err)`
+- Include `cause` when rethrowing lower-level errors

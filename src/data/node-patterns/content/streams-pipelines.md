@@ -2,32 +2,29 @@
 
 ## What they are
 
-Streams & Pipelines is a practical Node.js pattern you will see in production APIs and CLIs. Understanding it helps you design systems that stay testable under load.
+Streams process data in chunks â€” essential for large files and HTTP bodies. Use `pipeline` from `node:stream/promises` to forward errors and destroy streams cleanly.
 
 ## When to use
 
-- You need a clear boundary around Streams & Pipelines concerns
-- Multiple modules must collaborate without tight coupling
-- Failure modes should be explicit and observable
+- Log tailing, CSV transforms, file uploads
+- Proxying download/upload without loading entire payload in RAM
 
-```ts
-// Illustrative sketch — adapt to Express, Fastify, or NestJS
-export async function example() {
-  // Keep I/O at the edges; keep core logic pure where possible
-  return { ok: true as const };
-}
+## Example
+
+```typescript
+import { createReadStream, createWriteStream } from 'node:fs';
+import { pipeline } from 'node:stream/promises';
+import { createGzip } from 'node:zlib';
+
+await pipeline(
+  createReadStream('access.log'),
+  createGzip(),
+  createWriteStream('access.log.gz'),
+);
 ```
 
-## Tradeoffs
+## Pitfalls
 
-| Approach | Pros | Cons |
-|----------|------|------|
-| Ad-hoc code | Fast to write | Hard to test and reuse |
-| Streams & Pipelines pattern | Clear structure | Slightly more boilerplate |
-
-## Guidelines
-
-1. Name the boundary explicitly in modules and folders.
-2. Prefer dependency injection for side effects.
-3. Log correlation IDs across async hops.
-4. Add tests for the failure path, not only the happy path.
+- Forgetting error listeners on raw `pipe`
+- Object-mode vs binary-mode mismatch
+- Not handling partial UTF-8 chunks in custom parsers

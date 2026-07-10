@@ -1,33 +1,27 @@
 # Retry & Backoff
 
-## What they are
+## When to retry
 
-Retry & Backoff is a practical Node.js pattern you will see in production APIs and CLIs. Understanding it helps you design systems that stay testable under load.
+Network blips, 429/503 responses, lock contention â€” not validation errors.
 
-## When to use
+## Example
 
-- You need a clear boundary around Retry & Backoff concerns
-- Multiple modules must collaborate without tight coupling
-- Failure modes should be explicit and observable
-
-```ts
-// Illustrative sketch — adapt to Express, Fastify, or NestJS
-export async function example() {
-  // Keep I/O at the edges; keep core logic pure where possible
-  return { ok: true as const };
+```typescript
+export async function withRetry<T>(fn: () => Promise<T>, attempts = 3) {
+  let delay = 200;
+  for (let i = 0; i < attempts; i++) {
+    try {
+      return await fn();
+    } catch (err) {
+      if (i === attempts - 1) throw err;
+      await new Promise((r) => setTimeout(r, delay + Math.random() * 100));
+      delay *= 2;
+    }
+  }
+  throw new Error('unreachable');
 }
 ```
 
-## Tradeoffs
+## BullMQ / AWS SDK
 
-| Approach | Pros | Cons |
-|----------|------|------|
-| Ad-hoc code | Fast to write | Hard to test and reuse |
-| Retry & Backoff pattern | Clear structure | Slightly more boilerplate |
-
-## Guidelines
-
-1. Name the boundary explicitly in modules and folders.
-2. Prefer dependency injection for side effects.
-3. Log correlation IDs across async hops.
-4. Add tests for the failure path, not only the happy path.
+Use built-in retry policies; ensure handlers are idempotent with dedupe keys.

@@ -1,33 +1,30 @@
 # Middleware Composition
 
-## What they are
+## What it is
 
-Middleware Composition is a practical Node.js pattern you will see in production APIs and CLIs. Understanding it helps you design systems that stay testable under load.
+Middleware functions run in registration order: logging → security headers → body parser → auth → routes → error handler.
 
-## When to use
+## Express example
 
-- You need a clear boundary around Middleware Composition concerns
-- Multiple modules must collaborate without tight coupling
-- Failure modes should be explicit and observable
+```typescript
+import express from 'express';
+import helmet from 'helmet';
+import { requestId } from './request-id.js';
 
-```ts
-// Illustrative sketch � adapt to Express, Fastify, or NestJS
-export async function example() {
-  // Keep I/O at the edges; keep core logic pure where possible
-  return { ok: true as const };
-}
+const app = express();
+app.use(requestId);
+app.use(helmet());
+app.use(express.json({ limit: '1mb' }));
+app.use('/api', apiRouter);
+app.use(errorMiddleware);
 ```
 
-## Tradeoffs
+## Fastify hooks
 
-| Approach | Pros | Cons |
-|----------|------|------|
-| Ad-hoc code | Fast to write | Hard to test and reuse |
-| Middleware Composition pattern | Clear structure | Slightly more boilerplate |
+Fastify uses hooks (`onRequest`, `preHandler`) with encapsulation per plugin — prefer plugins for reusable stacks.
 
-## Guidelines
+## Tips
 
-1. Name the boundary explicitly in modules and folders.
-2. Prefer dependency injection for side effects.
-3. Log correlation IDs across async hops.
-4. Add tests for the failure path, not only the happy path.
+- Keep middleware pure and fast
+- Attach per-request logger with correlation id
+- Error middleware must have 4 parameters in Express

@@ -39,7 +39,7 @@
   <g transform="translate(900 140)">
     <rect width="200" height="200" rx="36" fill="#1a2332" stroke="#2a3548" stroke-width="1.5"/>
     <rect width="200" height="200" rx="36" fill="url(#brand)" fill-opacity="0.12"/>
-    <text x="100" y="128" text-anchor="middle" fill="url(#brand)" font-family="Segoe UI, system-ui, sans-serif" font-size="72" font-weight="700">🐍</text>
+    <text x="100" y="128" text-anchor="middle" fill="url(#brand)" font-family="Segoe UI, system-ui, sans-serif" font-size="72" font-weight="700">⬢</text>
   </g>
   <circle cx="1040" cy="520" r="6" fill="#5FA04E"/>
   <circle cx="1068" cy="520" r="6" fill="#68A063"/>

@@ -1,33 +1,25 @@
 # Plugin Architecture
 
-## What they are
+## What it is
 
-Plugin Architecture is a practical Node.js pattern you will see in production APIs and CLIs. Understanding it helps you design systems that stay testable under load.
+Plugins bundle routes, decorators, and config. Fastify plugins are encapsulated by default; `fastify-plugin` breaks encapsulation when needed. Nest modules declare imports/providers/controllers.
+
+## Fastify plugin
+
+```typescript
+import fp from 'fastify-plugin';
+
+export default fp(async (app) => {
+  app.decorate('db', createDb());
+  app.register(routes, { prefix: '/users' });
+});
+```
 
 ## When to use
 
-- You need a clear boundary around Plugin Architecture concerns
-- Multiple modules must collaborate without tight coupling
-- Failure modes should be explicit and observable
-
-```ts
-// Illustrative sketch — adapt to Express, Fastify, or NestJS
-export async function example() {
-  // Keep I/O at the edges; keep core logic pure where possible
-  return { ok: true as const };
-}
-```
+- Feature boundaries (billing, auth, analytics)
+- Testable units you can `inject` in isolation
 
 ## Tradeoffs
 
-| Approach | Pros | Cons |
-|----------|------|------|
-| Ad-hoc code | Fast to write | Hard to test and reuse |
-| Plugin Architecture pattern | Clear structure | Slightly more boilerplate |
-
-## Guidelines
-
-1. Name the boundary explicitly in modules and folders.
-2. Prefer dependency injection for side effects.
-3. Log correlation IDs across async hops.
-4. Add tests for the failure path, not only the happy path.
+- Deep plugin trees can hide registration order bugs â€” document boot sequence

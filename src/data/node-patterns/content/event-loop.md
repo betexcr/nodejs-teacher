@@ -1,33 +1,32 @@
-# Event Loop
+# Node.js Event Loop
 
-## What they are
+## What it is
 
-Event Loop is a practical Node.js pattern you will see in production APIs and CLIs. Understanding it helps you design systems that stay testable under load.
+The event loop is how Node runs your JavaScript on a single thread while overlapping I/O. libuv drives phases: timers, pending callbacks, poll, check, and close. Promises and `queueMicrotask` run as microtasks between phases.
 
-## When to use
+## When to use this mental model
 
-- You need a clear boundary around Event Loop concerns
-- Multiple modules must collaborate without tight coupling
-- Failure modes should be explicit and observable
+- Debugging “why did this run first?” ordering issues
+- Choosing `setImmediate` vs `process.nextTick`
+- Avoiding blocking CPU work on the main thread
 
-```ts
-// Illustrative sketch � adapt to Express, Fastify, or NestJS
-export async function example() {
-  // Keep I/O at the edges; keep core logic pure where possible
-  return { ok: true as const };
-}
+## Example
+
+```typescript
+import { readFile } from 'node:fs/promises';
+
+setTimeout(() => console.log('timeout'), 0);
+Promise.resolve().then(() => console.log('microtask'));
+console.log('sync');
+
+await readFile(import.meta.url, 'utf8');
+console.log('after io');
 ```
 
-## Tradeoffs
+Microtasks run before the next macrotask. Heavy sync work between awaits stalls all concurrent requests.
 
-| Approach | Pros | Cons |
-|----------|------|------|
-| Ad-hoc code | Fast to write | Hard to test and reuse |
-| Event Loop pattern | Clear structure | Slightly more boilerplate |
+## Interview tips
 
-## Guidelines
-
-1. Name the boundary explicitly in modules and folders.
-2. Prefer dependency injection for side effects.
-3. Log correlation IDs across async hops.
-4. Add tests for the failure path, not only the happy path.
+- CPU-bound work → Worker Threads or external service
+- `nextTick` runs before other microtasks — can starve I/O if abused
+- Cluster forks processes; workers share nothing by default

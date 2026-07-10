@@ -1,33 +1,26 @@
 # Logging & Correlation
 
-## What they are
+## Structured logging
 
-Logging & Correlation is a practical Node.js pattern you will see in production APIs and CLIs. Understanding it helps you design systems that stay testable under load.
+Use **Pino** or **Winston** JSON logs in production â€” searchable fields, not printf debugging.
 
-## When to use
+```typescript
+import pino from 'pino';
+import { randomUUID } from 'node:crypto';
 
-- You need a clear boundary around Logging & Correlation concerns
-- Multiple modules must collaborate without tight coupling
-- Failure modes should be explicit and observable
-
-```ts
-// Illustrative sketch — adapt to Express, Fastify, or NestJS
-export async function example() {
-  // Keep I/O at the edges; keep core logic pure where possible
-  return { ok: true as const };
+export function withRequestId(req, _res, next) {
+  req.id = req.headers['x-request-id'] ?? randomUUID();
+  req.log = logger.child({ requestId: req.id });
+  next();
 }
 ```
 
-## Tradeoffs
+## AsyncLocalStorage
 
-| Approach | Pros | Cons |
-|----------|------|------|
-| Ad-hoc code | Fast to write | Hard to test and reuse |
-| Logging & Correlation pattern | Clear structure | Slightly more boilerplate |
+Propagate request id through async calls without passing `req` everywhere.
 
-## Guidelines
+## Practices
 
-1. Name the boundary explicitly in modules and folders.
-2. Prefer dependency injection for side effects.
-3. Log correlation IDs across async hops.
-4. Add tests for the failure path, not only the happy path.
+- Log levels: error/warn/info/debug
+- Redact passwords and tokens
+- Ship logs to centralized stack (CloudWatch, Datadog)

@@ -1,33 +1,32 @@
 # Circuit Breaker
 
-## What they are
+## What it is
 
-Circuit Breaker is a practical Node.js pattern you will see in production APIs and CLIs. Understanding it helps you design systems that stay testable under load.
+After repeated failures calling a dependency, stop calling for a cooldown period — fail fast instead of piling up timeouts.
 
-## When to use
+## States
 
-- You need a clear boundary around Circuit Breaker concerns
-- Multiple modules must collaborate without tight coupling
-- Failure modes should be explicit and observable
+Closed (normal) → Open (reject) → Half-open (trial request)
 
-```ts
-// Illustrative sketch � adapt to Express, Fastify, or NestJS
-export async function example() {
-  // Keep I/O at the edges; keep core logic pure where possible
-  return { ok: true as const };
+## Sketch
+
+```typescript
+export class CircuitBreaker {
+  private failures = 0;
+  private openUntil = 0;
+
+  async exec<T>(fn: () => Promise<T>): Promise<T> {
+    if (Date.now() < this.openUntil) throw new Error('circuit open');
+    try {
+      const result = await fn();
+      this.failures = 0;
+      return result;
+    } catch (err) {
+      if (++this.failures >= 5) this.openUntil = Date.now() + 30_000;
+      throw err;
+    }
+  }
 }
 ```
 
-## Tradeoffs
-
-| Approach | Pros | Cons |
-|----------|------|------|
-| Ad-hoc code | Fast to write | Hard to test and reuse |
-| Circuit Breaker pattern | Clear structure | Slightly more boilerplate |
-
-## Guidelines
-
-1. Name the boundary explicitly in modules and folders.
-2. Prefer dependency injection for side effects.
-3. Log correlation IDs across async hops.
-4. Add tests for the failure path, not only the happy path.
+Libraries: opossum. Pair with retries only for idempotent operations.
