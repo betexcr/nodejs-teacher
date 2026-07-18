@@ -124,7 +124,11 @@ const BOT_UA =
 
 export const config = {
 
-  matcher: ['/((?!og/|assets/|favicon|challenges/|.*\\..*).*)'],
+  matcher: [
+
+    '/((?!og/|assets/|favicon|challenges/|sitemap|robots\\.txt|llms\\.txt|.*\\..*).*)',
+
+  ],
 
 };
 

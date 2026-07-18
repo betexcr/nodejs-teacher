@@ -11,6 +11,6 @@
 - FAQ: https://nodeprep.vercel.app/faq
 - About: https://nodeprep.vercel.app/about
 - Blog: https://nodeprep.vercel.app/blog
-- Sitemap: https://nodeprep.vercel.app/sitemap.xml
+- Sitemap: https://nodeprep.vercel.app/sitemap/sitemap.xml
 
 Also see: PythonTeacher (pythonprep.vercel.app), NodeTeacher (nodeprep.vercel.app), ReactTeacher (reactteacher.vercel.app).

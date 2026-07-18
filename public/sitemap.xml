@@ -2,1249 +2,1249 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://nodeprep.vercel.app/about</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/blog</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/blog/backend-system-design-node-interview</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/blog/best-free-nodejs-interview-prep</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/blog/complete-nodejs-interview-guide-2026</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/blog/express-vs-fastify-interview</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/blog/nestjs-interview-questions</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/blog/node-async-event-loop-interview</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/blog/node-data-structures-interview</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/blog/node-interview-questions-2026</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/blog/node-streams-interview-questions</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/blog/node-system-design-without-faang-scale</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/blog/node-testing-vitest-jest-interview</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/blog/two-week-nodejs-interview-study-plan</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/blog/typescript-node-interview-guide</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/easy</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/easy/01-fizzbuzz</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/easy/02-string-parsing</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/easy/03-file-line-counter</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/easy/04-json-config</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/easy/05-cli-args</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/easy/06-fetch-client</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/easy/07-http-hello</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/easy/08-env-config</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/easy/09-vitest-sum</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/easy/10-buffer-encoding</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/easy/11-stream-lines</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/easy/12-retry-helper</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/easy/13-map-set-unique</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/easy/14-url-search-params</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/easy/15-simple-logger</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/easy/16-zod-parse</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/easy/17-esm-module</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/easy/18-path-safe</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/easy/19-typescript-util</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/easy/20-git-checklist</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/hard</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/hard/event-driven-orders</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/hard/k8s-health</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/hard/nestjs-rbac</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/hard/opentelemetry</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/hard/prisma-transactions</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/hard/production-dockerfile</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/hard/rag-ingest</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/hard/structured-llm</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/medium</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/medium/01-express-crud</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/medium/02-fastify-plugin</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/medium/03-nestjs-module</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/medium/04-prisma-queries</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/medium/05-mongoose-model</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/medium/06-redis-cache</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/medium/07-jwt-middleware</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/medium/08-refresh-tokens</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/medium/09-openapi-spec</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/medium/10-graphql-resolver</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/medium/11-websocket-chat</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/medium/12-bullmq-worker</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/medium/13-sqs-consumer</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/medium/14-kafka-consumer</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/medium/15-multipart-upload</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/medium/16-rate-limiter</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/medium/17-repository-pattern</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/medium/18-factory-strategy</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/medium/19-pino-request-id</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/medium/20-zod-config</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/medium/21-dockerized-api</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/medium/22-tsup-library</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/medium/23-vitest-playwright</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/medium/24-worker-threads</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/medium/25-child-process</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/medium/26-domain-events</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/medium/27-clean-architecture</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/medium/28-grpc-stub</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/very-hard</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/very-hard/distributed-scheduler</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/very-hard/event-sourcing-cqrs</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/very-hard/mcp-server</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/very-hard/multi-agent</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/challenges/very-hard/production-rag</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/compare/free-nodejs-interview-prep-resources</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/compare/nodeprep-vs-exercism</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/compare/nodeprep-vs-freecodecamp</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/faq</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/flashcards</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/flashcards/advanced-js</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/flashcards/ai-llm-rag-mcp</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/flashcards/async-event-loop</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/flashcards/auth-security</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/flashcards/cloud-aws</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/flashcards/databases-sql</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/flashcards/devops-docker</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/flashcards/express</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/flashcards/fastify</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/flashcards/intermediate-js</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/flashcards/js-fundamentals</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/flashcards/messaging-microservices</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/flashcards/modules-tooling</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/flashcards/mongodb-redis</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/flashcards/nestjs</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/flashcards/node-runtime</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/flashcards/orm-odm</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/flashcards/streams-buffers</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/flashcards/testing</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/flashcards/typescript</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/get-started</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/01-express-crud</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/01-fizzbuzz</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/02-fastify-plugin</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/02-string-parsing</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/03-file-line-counter</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/03-nestjs-module</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/04-json-config</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/04-prisma-queries</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/05-cli-args</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/05-mongoose-model</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/06-fetch-client</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/06-redis-cache</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/07-http-hello</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/07-jwt-middleware</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/08-env-config</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/08-refresh-tokens</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/09-openapi-spec</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/09-vitest-sum</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/10-buffer-encoding</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/10-graphql-resolver</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/11-stream-lines</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/11-websocket-chat</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/12-bullmq-worker</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/12-retry-helper</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/13-map-set-unique</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/13-sqs-consumer</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/14-kafka-consumer</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/14-url-search-params</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/15-multipart-upload</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/15-simple-logger</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/16-rate-limiter</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/16-zod-parse</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/17-esm-module</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/17-repository-pattern</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/18-factory-strategy</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/18-path-safe</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/19-pino-request-id</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/19-typescript-util</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/20-git-checklist</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/20-zod-config</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/21-dockerized-api</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/22-tsup-library</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/23-vitest-playwright</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/24-worker-threads</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/25-child-process</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/26-domain-events</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/27-clean-architecture</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/28-grpc-stub</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/distributed-scheduler</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/event-driven-orders</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/event-sourcing-cqrs</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/k8s-health</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/mcp-server</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/multi-agent</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/nestjs-rbac</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/opentelemetry</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/prisma-transactions</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/production-dockerfile</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/production-rag</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/rag-ingest</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/interview-questions/structured-llm</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/node-basics</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/node-patterns</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/node-patterns/async-concurrency</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/node-patterns/circuit-breaker</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/node-patterns/clean-architecture</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/node-patterns/cli-design</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/node-patterns/error-handling</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/node-patterns/event-loop</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/node-patterns/factory-strategy</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/node-patterns/hexagonal</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/node-patterns/logging-correlation</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/node-patterns/middleware-composition</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/node-patterns/nest-modules</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/node-patterns/plugin-architecture</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/node-patterns/repository-unit-of-work</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/node-patterns/retry-backoff</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/node-patterns/streams-pipelines</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/node-patterns/twelve-factor-config</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/system-design</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/system-design/analytics-pipeline</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/system-design/auth-system</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/system-design/caching-redis</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/system-design/etl-pipeline</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/system-design/feature-flags</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/system-design/file-upload-s3</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/system-design/llm-agent-tools</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/system-design/log-aggregation</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/system-design/multi-region-deploy</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/system-design/multi-tenant-saas</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/system-design/notification-service</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/system-design/observability-stack</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/system-design/payment-webhooks</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/system-design/rag-qa-api</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/system-design/rate-limited-api</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/system-design/realtime-chat</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/system-design/scheduled-jobs</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/system-design/search-autocomplete</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/system-design/task-queue</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/system-design/url-shortener</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nodeprep.vercel.app/system-design/vector-search</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-07-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
